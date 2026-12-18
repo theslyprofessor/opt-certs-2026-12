@@ -1,0 +1,19 @@
+{
+  "constant": "C_84a",
+  "description": "Exact rational certificate for Erdoes planar unit distance exponent C_84 >= 104804804 / 100000000 = 1.04804804",
+  "base_tower_repo": "spiderduckpig/planar-unit-distances-1048048",
+  "base_tower_commit": "8c5d817589d5ce0c64b8577347da6f4b0590650c",
+  "delta": [48048040, 1000000000],
+  "exponent": [104804804, 100000000],
+  "mark_edge": [764, 1000000],
+  "mark_corner": [31, 100000000],
+  "q_cut": 1690000,
+  "q_mid": 9000000,
+  "q_max": 64000000,
+  "c1": [42, 100],
+  "c2": [33, 100],
+  "budget_c": 130000,
+  "grid_n": 28,
+  "shift_allowance": [1, 100000000000],
+  "seq_error": [1, 100000000000]
+}

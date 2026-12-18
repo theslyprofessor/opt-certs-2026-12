@@ -1,0 +1,60 @@
+{
+  "basis": {
+    "B_rem_ub": "184158884967281558953693/100000000000000000000000",
+    "V": "43399/1000",
+    "h": "7/20",
+    "twin_prime_constant_ub": "1320324/1000000",
+    "zero_theorem": "[OAI26e] Theorem 1.1 and Corollary 1.2 (same basis as [Gu2026], [Tir2026-81a], [NW2026-81aU])"
+  },
+  "certified_upper_bound": {
+    "B_dec_exact": "53/35",
+    "B_rem_10d": "1.8415888497",
+    "C_half_z0": "1.00845165",
+    "C_half_z0_over_2": "1.10084077",
+    "J0_exact": "106/35",
+    "b0_gamma_1_3_hi": "2.67900540",
+    "enclosure_10d": "2.0760415264",
+    "pole_10d": "0.2294688980",
+    "s43_210_hi": "1.36449309",
+    "target_decimal": "2.076042",
+    "target_rational": "2076042/1000000",
+    "zeros_10d": "0.0049837787"
+  },
+  "comparison": {
+    "vs_Gu2026": {
+      "gain_decimal": "0.000381",
+      "new": "2.076042",
+      "previous": "2.076423"
+    },
+    "vs_NW2026_81aU": {
+      "gain_decimal": "0.000049",
+      "new": "2.076042",
+      "previous": "2.076091"
+    },
+    "vs_Tir2026_81a": {
+      "gain_decimal": "0.000257",
+      "new": "2.076042",
+      "previous": "2.076299"
+    }
+  },
+  "constant": "C_81a",
+  "name": "Brun's Constant (upper bound)",
+  "parameters": {
+    "B0": "11/50",
+    "a": "71/125",
+    "t": "6/25",
+    "x0_b": "31/10",
+    "x0_r": "23/10",
+    "x1_b": "16/5",
+    "x1_r": "21/10"
+  },
+  "verifier": {
+    "ast_asserts": 0,
+    "ast_float_calls": 0,
+    "ast_float_literals": 0,
+    "file": "verify_c81a_v2.py",
+    "negative_controls_refused": 7,
+    "sha256": "581e347659053a2b818f8a2a9f428131afa55c06cc768f22417822c17bf19c3c"
+  },
+  "version": "v2"
+}

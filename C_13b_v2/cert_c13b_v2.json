@@ -1,0 +1,13 @@
+{
+  "schema": "c13b_v2_exact_rational_certificate",
+  "constant": "C_13b",
+  "bound_type": "upper",
+  "construction": "Gu (2026) 4-parameter convex universal cover with (-w, H0) hexagon-face dual Chord Lemma",
+  "parameters": {
+    "a": [12531426, 100000000],
+    "b0": [3683328, 100000000],
+    "c0": [12569503, 100000000],
+    "tan_half_delta": [4944907, 100000000]
+  },
+  "claimed_upper_bound": [844081119339, 1000000000000]
+}

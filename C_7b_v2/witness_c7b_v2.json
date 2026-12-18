@@ -1,0 +1,36 @@
+{
+  "constant": "C_7b",
+  "version": "v2",
+  "description": "Irrationality measure upper bound for Gamma(1/4) via rational-scaled clipped-disk uniform law with sharp Gauss-circle square-lattice neighbor-sum bounds over prajaybasu/gamma-measure (PALOMAR-2026-11-29-000123 v1)",
+  "live_record_bound": 676192086804691384797,
+  "live_record_reference": "Du2026-7b (PALOMAR-2026-12-16-000008 v1)",
+  "pr1099_bound": 620659060506652254913,
+  "pr1099_reference": "C_7b PR #1099",
+  "schedule": {
+    "q_s": 10,
+    "u_min": 5,
+    "m_h": 154,
+    "w_h": 186,
+    "b_h": 15056,
+    "tau_h": 91,
+    "rank_tenths": 18,
+    "outer_tenths": 36,
+    "slope_num": 1233391,
+    "slope_den": 100,
+    "slope_offset": 21,
+    "lattice_k0": 20
+  },
+  "conversion": {
+    "D": 39081336100,
+    "K": 2438549681,
+    "U": 2438574067,
+    "c": 4,
+    "m": 29305253198,
+    "J": 381151996067599438053
+  },
+  "t_partition": [
+    50, 65, 90, 130, 200, 320, 500, 800, 1300, 2200,
+    3800, 6500, 11000, 19000, 32000, 55000, 90000, 130000,
+    160000, 180000, 190000, 194000, 196000, 197000, 197400, 197690
+  ]
+}

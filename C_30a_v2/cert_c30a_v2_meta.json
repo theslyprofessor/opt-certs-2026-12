@@ -1,0 +1,17 @@
+{
+  "constant": "C_30a",
+  "description": "Stanley-Wilf limit for Av(1324), upper bound via 8th-moment 3-factor Holder + L=11 Symmetric Joint L^8(u,v) 1-step Minkowski operator",
+  "m": 8,
+  "L": 11,
+  "x": [39, 50],
+  "y": [113, 125],
+  "r0": [4232372, 10000000],
+  "M_hi": [59138801, 10000000],
+  "K_hi": [115837, 50000],
+  "U_cert": [643557, 50000],
+  "bin_file": "cert_c30a_v2.bin.gz",
+  "bin_sha256": "12ac626d51d89981f433cfbda0f60570296f86374585d73229d0e864fdccdef2",
+  "states_c0": 4194304,
+  "states_c1": 2097152,
+  "total_inequalities": 6291456
+}

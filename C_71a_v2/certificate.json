@@ -1,0 +1,44 @@
+{
+  "constant": "C_71a",
+  "description": "Fourier Entropy-Influence lower bound C_71 >= C_mon > 65218511676824 / 10^13 via bottom-state multi-scale AG(2,3) positive-bias round dynamics",
+  "C": "65218511676824/10000000000000",
+  "C_decimal": "6.5218511676824",
+  "live_baselines": {
+    "Vat2026_unasterisked": "6.521851167347822397",
+    "Gu2026_asterisked": "6.52185116767",
+    "Kaw2026_71a_asterisked": "6.521851167681"
+  },
+  "precision": {
+    "bits": 224,
+    "log_series_terms": 80
+  },
+  "base_fixed_point": {
+    "depth_A": 16,
+    "depth_F": 17
+  },
+  "invariant_interval": {
+    "bottom": "274/10000000",
+    "middle": "2765/100000000",
+    "top": "278/10000000"
+  },
+  "lyapunov": {
+    "A_curv": "12",
+    "delta": "1/1000"
+  },
+  "round_architecture": {
+    "n_up_expand9": 4,
+    "corner_gate_level": 3,
+    "n_joints_total": 6,
+    "low_branch_ax2_tail_joints": 1,
+    "high_branch_ax2_tail_joints": 0,
+    "post_expand_arity": 8
+  },
+  "seed_gate": {
+    "formula": "z OR (y_1 AND ... AND y_14 AND (u_1 OR u_2 OR u_3 OR (u_4 AND u_5)))",
+    "and_chain_len": 14,
+    "h_vars": 5,
+    "expected_h_ones": 29,
+    "expected_mean": "29/1048576",
+    "expected_influence": "131169/131072"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "constant": "C_31a",
+  "description": "Binary Chvatal-Sankoff constant upper bound via Extended Chain Covering Lemma and coupled partial-order redistribution on M_13",
+  "upstream_automaton": {
+    "reference": "Tom2026",
+    "automaton": "M_13",
+    "h": 13,
+    "b": 25,
+    "z_num": 223,
+    "z_den": 625,
+    "lambda_num": 8116075413730513074,
+    "lambda_den": 18446744073709551616
+  },
+  "redistribution": {
+    "k": 26,
+    "j_max": 12,
+    "j_uncoupled": 10,
+    "coupled_edges": [
+      {
+        "source_d": -1,
+        "target_d": -11,
+        "source_p": 24,
+        "target_p": 14,
+        "w": 10,
+        "j": 11,
+        "chain_m2_count": 1,
+        "chain_m1_count": 9
+      },
+      {
+        "source_d": -2,
+        "target_d": -12,
+        "source_p": 23,
+        "target_p": 13,
+        "w": 10,
+        "j": 12,
+        "chain_m2_count": 2,
+        "chain_m1_count": 8
+      }
+    ]
+  },
+  "claimed_upper_bound": {
+    "num": 8219629193816215,
+    "den": 10000000000000000,
+    "decimal": "0.8219629193816215"
+  }
+}

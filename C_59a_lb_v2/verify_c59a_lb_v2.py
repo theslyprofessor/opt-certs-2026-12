@@ -1,0 +1,475 @@
+#!/usr/bin/env python3
+"""
+Exact zero-float pure-stdlib verifier for C_59a (bidisc Bohr radius K_2) lower bound:
+    K_2 >= 302825279371 / 10^12 = 0.302825279371
+
+Certifies a degree-20 swap-symmetric sparse Agler-Herglotz SDP / matrix-cube certificate
+at base radius r0 = 6056505587 / 20000000000 = 0.30282527935, plus exact Kirschenman
+rescaling to s = 302825279371 / 10^12, using only Python stdlib exact integer and
+Fraction arithmetic (zero floats, zero asserts).
+"""
+
+import copy
+import gzip
+import json
+import math
+import operator
+import pathlib
+import sys
+import time
+from fractions import Fraction
+
+
+def require(cond, msg):
+    if not cond:
+        raise ValueError(msg)
+
+
+def strict_int(v, ctx):
+    if type(v) is not int:
+        raise ValueError(f"Non-integer value in {ctx}: {v!r}")
+    return v
+
+
+def canon_monomials(K):
+    return [(a, n - a) for n in range(K + 1) for a in range(n, -1, -1)]
+
+
+def unpack_lower(lower, n, ctx):
+    require(type(lower) is list and len(lower) == n, f"{ctx}: bad row count")
+    mat = [[0] * n for _ in range(n)]
+    for i in range(n):
+        row = lower[i]
+        require(type(row) is list and len(row) == i + 1, f"{ctx}: bad row {i} length")
+        for j in range(i + 1):
+            v = strict_int(row[j], f"{ctx}[{i}][{j}]")
+            mat[i][j] = v
+            mat[j][i] = v
+    return mat
+
+
+def verify_pd_gram_residual(Aint, witness, ctx):
+    """
+    Prove symmetric integer matrix Aint is strictly positive definite via:
+        R = 2^(2*t) * (Lambda Aint Lambda) - 2^(sh) * (L L^T)
+    where Lambda = diag(2^k_i), k_i >= 0, t >= 0, sh >= 0 even, L lower-triangular int.
+    If R is strictly diagonally dominant (R[i][i] > sum_{j != i} |R[i][j]| for all i),
+    then R > 0 by Gershgorin's theorem, hence 2^(2*t) Lambda Aint Lambda = 2^sh L L^T + R > 0,
+    hence Aint > 0.
+    """
+    n = len(Aint)
+    require(n > 0, f"{ctx}: empty matrix")
+    k = witness.get("k")
+    t = strict_int(witness.get("t"), f"{ctx}.t")
+    sh = strict_int(witness.get("sh"), f"{ctx}.sh")
+    L = witness.get("L")
+    require(t >= 0 and sh >= 0 and (sh & 1) == 0, f"{ctx}: invalid t={t}, sh={sh}")
+    require(type(k) is list and len(k) == n, f"{ctx}: bad k length")
+    require(type(L) is list and len(L) == n, f"{ctx}: bad L length")
+
+    k_int = [strict_int(ki, f"{ctx}.k[{i}]") for i, ki in enumerate(k)]
+    for i, ki in enumerate(k_int):
+        require(ki >= 0, f"{ctx}: negative k[{i}]")
+        require(Aint[i][i] > 0, f"{ctx}: non-positive diagonal at {i}")
+
+    L_rows = []
+    for i in range(n):
+        row = L[i]
+        require(type(row) is list and len(row) == i + 1, f"{ctx}: bad L[{i}] length")
+        L_rows.append([strict_int(v, f"{ctx}.L[{i}][{j}]") for j, v in enumerate(row)])
+
+    mul = operator.mul
+    two_t = 2 * t
+    # Accumulate off-diagonal absolute sums symmetrically in one upper-triangle pass
+    off_sums = [0] * n
+    diag_r = [0] * n
+    for i in range(n):
+        ki = k_int[i]
+        Li = L_rows[i]
+        Arow = Aint[i]
+        # Diagonal entry j == i
+        dot_ii = sum(map(mul, Li, Li))
+        d_val = (Arow[i] << (2 * ki + two_t)) - (dot_ii << sh)
+        require(d_val > 0, f"{ctx}: non-positive residual diagonal at row {i}")
+        diag_r[i] = d_val
+        # Strictly lower entries j < i
+        for j in range(i):
+            Lj = L_rows[j]
+            # len(Lj) == j + 1 <= len(Li) == i + 1; map(mul, Li, Lj) stops at j + 1
+            dot_ij = sum(map(mul, Li, Lj))
+            r_ij = (Arow[j] << (ki + k_int[j] + two_t)) - (dot_ij << sh)
+            a_ij = -r_ij if r_ij < 0 else r_ij
+            off_sums[i] += a_ij
+            off_sums[j] += a_ij
+
+    for i in range(n):
+        require(
+            diag_r[i] > off_sums[i],
+            f"{ctx}: strict diagonal dominance failed at row {i} (diag={diag_r[i]}, off={off_sums[i]})",
+        )
+
+
+def exact_sqrt_upper(n, prec_pow10=18):
+    """Exact rational upper bound ceil(sqrt(n) * 10^p) / 10^p using math.isqrt."""
+    scale = 10 ** prec_pow10
+    target = n * scale * scale
+    root = math.isqrt(target)
+    if root * root < target:
+        root += 1
+    return Fraction(root, scale)
+
+
+def exact_newman_tail_upper(K, r_frac, n_cut=60):
+    """
+    Rigorous rational upper bound on T_{K+1}(r) = 2 * sum_{n >= K+1} sqrt(n) * r^n.
+    Uses math.isqrt ceiling for K+1 <= n <= n_cut, and 2*sqrt(n) <= n + 1 for n > n_cut
+    with the closed-form sum_{n >= M} (n + 1) r^n = r^M * ((M + 1)/(1 - r) + r/(1 - r)^2).
+    """
+    require(0 < r_frac < 1, "r must be in (0, 1)")
+    tot = Fraction(0, 1)
+    r_pow = r_frac ** (K + 1)
+    for n in range(K + 1, n_cut + 1):
+        tot += 2 * exact_sqrt_upper(n) * r_pow
+        r_pow *= r_frac
+    M = n_cut + 1
+    # Verify 2*sqrt(M) <= M + 1 (true for all M >= 1 since (M-1)^2 >= 0)
+    require(4 * M <= (M + 1) * (M + 1), "tail bound inequality failed")
+    om = 1 - r_frac
+    rem = r_pow * (Fraction(M + 1, 1) / om + r_frac / (om * om))
+    return tot + rem
+
+
+def verify_cert(cert, skip_cubes=False):
+    """
+    Full exact verification of the K=20 swap-symmetric sparse Agler-Herglotz certificate.
+    Returns dict of exact rational summary quantities.
+    """
+    require(cert.get("format") == "c59a-k20-swap-chol-v2", "unexpected certificate format")
+    K = strict_int(cert.get("K"), "K")
+    sbits = strict_int(cert.get("sbits"), "sbits")
+    wbits = strict_int(cert.get("wbits"), "wbits")
+    require(K >= 2 and sbits >= 1 and wbits >= 1, "invalid K/sbits/wbits")
+    den = 1 << sbits
+
+    r0_pair = cert.get("r0")
+    B_pair = cert.get("B")
+    s_pair = cert.get("s_rescaled")
+    require(type(r0_pair) is list and len(r0_pair) == 2, "bad r0")
+    require(type(B_pair) is list and len(B_pair) == 2, "bad B")
+    require(type(s_pair) is list and len(s_pair) == 2, "bad s_rescaled")
+
+    r_num = strict_int(r0_pair[0], "r0[0]")
+    r_den = strict_int(r0_pair[1], "r0[1]")
+    B_num = strict_int(B_pair[0], "B[0]")
+    B_den = strict_int(B_pair[1], "B[1]")
+    s_num = strict_int(s_pair[0], "s[0]")
+    s_den = strict_int(s_pair[1], "s[1]")
+
+    require(0 < r_num < r_den, "r0 out of (0, 1)")
+    require(B_num > 0 and B_den == den, "B must be positive with denominator 2^sbits")
+    require(0 < s_num < s_den, "s_rescaled out of (0, 1)")
+
+    r0 = Fraction(r_num, r_den)
+    B_frac = Fraction(B_num, B_den)
+    s_frac = Fraction(s_num, s_den)
+    require(s_frac >= r0, "s_rescaled must be >= r0")
+
+    mons = canon_monomials(K)
+    N = len(mons)
+    idx = {m: i for i, m in enumerate(mons)}
+    deg = [a + b for a, b in mons]
+    sw = [idx[(b, a)] for a, b in mons]
+    sh1 = [idx.get((a + 1, b), -1) for a, b in mons]
+    e1 = idx[(1, 0)]
+    e2 = idx[(0, 1)]
+
+    # 1. Unpack Z0 interior and verify border placeholders, symmetry, and swap symmetry
+    Z0 = unpack_lower(cert.get("Z0_lower"), N, "Z0")
+    for a in range(N):
+        require(Z0[a][0] == 0 and Z0[0][a] == 0, f"Z0 border placeholder nonzero at {a}")
+        sa = sw[a]
+        for b in range(a + 1):
+            require(Z0[a][b] == Z0[sa][sw[b]], f"Z0 swap symmetry failed at ({a}, {b})")
+
+    # 2. Validate cube list completeness and uniqueness
+    cube_list = cert.get("cube")
+    expected_ms = [i for i in range(N) if deg[i] >= 2]
+    require(type(cube_list) is list and len(cube_list) == len(expected_ms), "bad cube count")
+    cube_by_m = {}
+    for pos, cb in enumerate(cube_list):
+        m_idx = strict_int(cb.get("m"), f"cube[{pos}].m")
+        require(m_idx not in cube_by_m, f"duplicate cube entry for m={m_idx}")
+        cube_by_m[m_idx] = cb
+    require(sorted(cube_by_m.keys()) == expected_ms, "cube monomial set mismatch")
+
+    # 3. Parse all Z_m and verify exact swap equivariance Z_{sw[m]} == S Z_m S
+    Zm_dicts = {}
+    for m_idx in expected_ms:
+        cb = cube_by_m[m_idx]
+        z_entries = cb.get("Z")
+        require(type(z_entries) is list, f"cube[{m_idx}].Z not list")
+        zd = {}
+        for entry in z_entries:
+            require(type(entry) is list and len(entry) == 3, f"bad Z entry in m={m_idx}")
+            a = strict_int(entry[0], f"Z[{m_idx}].a")
+            b = strict_int(entry[1], f"Z[{m_idx}].b")
+            v = strict_int(entry[2], f"Z[{m_idx}].v")
+            require(1 <= a < N and 1 <= b < N, f"Z index out of range in m={m_idx}: ({a},{b})")
+            require((a, b) not in zd, f"duplicate Z entry in m={m_idx}: ({a},{b})")
+            if v != 0:
+                zd[(a, b)] = v
+        Zm_dicts[m_idx] = zd
+
+    for m_idx in expected_ms:
+        sm = sw[m_idx]
+        z1 = Zm_dicts[m_idx]
+        z2 = Zm_dicts[sm]
+        require(len(z1) == len(z2), f"Z swap size mismatch at m={m_idx}")
+        for (a, b), v in z1.items():
+            require(z2.get((sw[a], sw[b])) == v, f"Z swap equivariance failed at m={m_idx}, ({a},{b})")
+
+    # 4. Precompute exact upper-bound weights w_d / 2^wbits >= r0^d for 2 <= d <= K
+    w_num = {}
+    for dm in range(2, K + 1):
+        num = (r_num ** dm) << wbits
+        den_dm = r_den ** dm
+        wd = (num + den_dm - 1) // den_dm
+        require(wd * den_dm >= num, f"weight upper bound failed for degree {dm}")
+        w_num[dm] = wd
+
+    # 5. Build M1_int = (2 * r_den * 2^(sbits + wbits)) * M1_tilde and verify all 228 cube blocks
+    M1_int = [[0] * N for _ in range(N)]
+    f_z0 = (2 * r_den) << wbits
+    for a in range(N):
+        sa = sh1[a]
+        for b in range(N):
+            sb = sh1[b]
+            vi = -Z0[a][b]
+            if sa != -1 and sb != -1:
+                vi += Z0[sa][sb]
+            if vi != 0:
+                M1_int[a][b] = vi * f_z0
+
+    # Inject exact Z0 border: Z0[0,0] = -B/2, Z0[e_i,0] = Z0[0,e_i] = r0/2
+    M1_int[0][0] += B_num * (r_den << wbits)
+    b_edge = r_num << (sbits + wbits)
+    M1_int[e1][0] -= b_edge
+    M1_int[0][e1] -= b_edge
+    M1_int[e2][0] -= b_edge
+    M1_int[0][e2] -= b_edge
+
+    f_pq = 2 * r_den
+    half_den = den >> 1
+    for m_idx in expected_ms:
+        cb = cube_by_m[m_idx]
+        rd_raw = cb.get("Rd")
+        cd_raw = cb.get("Cd")
+        require(type(rd_raw) is list and type(cd_raw) is list, f"bad Rd/Cd at m={m_idx}")
+        rd = [strict_int(x, f"Rd[{m_idx}]") for x in rd_raw]
+        cd = [strict_int(x, f"Cd[{m_idx}]") for x in cd_raw]
+        nr = len(rd)
+        nc = len(cd)
+        require(len(set(rd)) == nr and all(0 <= x < N for x in rd), f"invalid Rd at m={m_idx}")
+        require(len(set(cd)) == nc and all(0 <= x < N for x in cd), f"invalid Cd at m={m_idx}")
+
+        P_int = unpack_lower(cb.get("P_lower"), nr, f"P[{m_idx}]")
+        Q_int = unpack_lower(cb.get("Q_lower"), nc, f"Q[{m_idx}]")
+
+        # Subtract w_d * (E_R P E_R^T + E_C Q E_C^T) from M1_int
+        wm = w_num[deg[m_idx]] * f_pq
+        for i in range(nr):
+            ga = rd[i]
+            rowP = P_int[i]
+            rowM = M1_int[ga]
+            for j in range(nr):
+                rowM[rd[j]] -= wm * rowP[j]
+        for i in range(nc):
+            ga = cd[i]
+            rowQ = Q_int[i]
+            rowM = M1_int[ga]
+            for j in range(nc):
+                rowM[cd[j]] -= wm * rowQ[j]
+
+        if skip_cubes:
+            continue
+
+        # Compute exact D_1(Z_m) = J_1^T Z_m J_1 - Z_m and verify support (H3a)
+        D1 = {}
+        zd = Zm_dicts[m_idx]
+        for (x, yv), v in zd.items():
+            D1[(x, yv)] = D1.get((x, yv), 0) - v
+            mx = mons[x]
+            my = mons[yv]
+            if mx[0] >= 1 and my[0] >= 1:
+                px = idx[(mx[0] - 1, mx[1])]
+                py = idx[(my[0] - 1, my[1])]
+                D1[(px, py)] = D1.get((px, py), 0) + v
+        # Prescribed column-0 entry Z_m[m, 0] = 1/2 (note my[0] == 0 so no shifted term)
+        D1[(m_idx, 0)] = D1.get((m_idx, 0), 0) - half_den
+
+        r_pos = {g: i for i, g in enumerate(rd)}
+        c_pos = {g: i for i, g in enumerate(cd)}
+        ntot = nr + nc
+        C_int = [[0] * ntot for _ in range(ntot)]
+        for i in range(nr):
+            rowP = P_int[i]
+            rowC = C_int[i]
+            for j in range(nr):
+                rowC[j] = rowP[j]
+        for i in range(nc):
+            rowQ = Q_int[i]
+            rowC = C_int[nr + i]
+            for j in range(nc):
+                rowC[nr + j] = rowQ[j]
+
+        for (a, b), v in D1.items():
+            if v == 0:
+                continue
+            require(
+                a in r_pos and b in c_pos,
+                f"H3a support violation at m={mons[m_idx]}: D_1(Z_m)[{mons[a]}, {mons[b]}] = {v} != 0",
+            )
+            ri = r_pos[a]
+            ci = c_pos[b]
+            C_int[ri][nr + ci] = v
+            C_int[nr + ci][ri] = v
+
+        # Certify cube block C_{m,1} > 0 (H3b)
+        verify_pd_gram_residual(C_int, cb.get("w"), f"cube[{m_idx}]")
+
+    # 6. Certify main LMI M1_tilde > 0 (H4)
+    verify_pd_gram_residual(M1_int, cert.get("M1_witness"), "M1")
+
+    # 7. Exact rational tail and slack at base radius r0
+    tail_r0 = exact_newman_tail_upper(K, r0)
+    slack_r0 = 1 - B_frac - tail_r0
+    require(slack_r0 > 0, f"base radius r0 budget failed: 1 - B - T = {slack_r0}")
+
+    # 8. Exact Kirschenman rescaling to s_rescaled >= r0:
+    #    sum_{n>=1} a_n s^n <= (s/r0) B + sum_{n=2}^K 2*sqrt(n)*(s^n - s*r0^{n-1}) + T_{K+1}(s) < 1
+    rescaled_sum = (s_frac / r0) * B_frac
+    for n in range(2, K + 1):
+        diff_pow = (s_frac ** n) - s_frac * (r0 ** (n - 1))
+        require(diff_pow >= 0, "rescaling monotonicity failed")
+        rescaled_sum += 2 * exact_sqrt_upper(n) * diff_pow
+    tail_s = exact_newman_tail_upper(K, s_frac)
+    rescaled_sum += tail_s
+    slack_s = 1 - rescaled_sum
+    require(slack_s > 0, f"rescaled radius s budget failed: 1 - RHS = {slack_s}")
+
+    return {
+        "K": K,
+        "N": N,
+        "num_cubes": len(expected_ms),
+        "r0": r0,
+        "B": B_frac,
+        "s": s_frac,
+        "tail_r0": tail_r0,
+        "slack_r0": slack_r0,
+        "tail_s": tail_s,
+        "slack_s": slack_s,
+    }
+
+
+def fmt_dec(frac, digits=15):
+    """Exact decimal formatting of a Fraction without using float()."""
+    neg = frac < 0
+    f = -frac if neg else frac
+    scale = 10 ** digits
+    scaled = (f.numerator * scale) // f.denominator
+    int_part = scaled // scale
+    frac_part = scaled % scale
+    sign = "-" if neg else ""
+    return f"{sign}{int_part}.{frac_part:0{digits}d}"
+
+
+def run_negative_controls(cert):
+    """Run 8/8 planted-error negative controls; every mutated copy MUST be rejected."""
+    controls = []
+
+    # NC1: Push s_rescaled above budget (+1 in 12th decimal)
+    def nc1(c):
+        c["s_rescaled"] = [c["s_rescaled"][0] + 1, c["s_rescaled"][1]]
+    controls.append(("NC1_s_too_high", nc1, True))
+
+    # NC2: Push base radius r0 above feasibility (+5e-10), keeping s == r0 so M1 PD check is hit
+    def nc2(c):
+        new_r0 = [c["r0"][0] + 10, c["r0"][1]]
+        c["r0"] = new_r0
+        c["s_rescaled"] = list(new_r0)
+    controls.append(("NC2_r0_too_high", nc2, True))
+
+    # NC3: Decrease B below feasible value (-2^28 / 2^60)
+    def nc3(c):
+        c["B"] = [c["B"][0] - (1 << 28), c["B"][1]]
+    controls.append(("NC3_B_too_small", nc3, True))
+
+    # NC4: Break Z0 swap symmetry: perturb ((1,0),(1,0)) without ((0,1),(0,1))
+    def nc4(c):
+        c["Z0_lower"][1][1] += 1
+    controls.append(("NC4_Z0_swap_broken", nc4, True))
+
+    # NC5: Break Z_m swap equivariance
+    def nc5(c):
+        c["cube"][0]["Z"][0][2] += 1
+    controls.append(("NC5_Zm_swap_broken", nc5, True))
+
+    # NC6: Negate a diagonal entry of P in a cube block (destroys cube PD)
+    def nc6(c):
+        c["cube"][-1]["P_lower"][0][0] = -abs(c["cube"][-1]["P_lower"][0][0]) - 1
+    controls.append(("NC6_cube_P_nonpos", nc6, False))
+
+    # NC7: Drop an index from Rd of a cube block (violates H3a support)
+    def nc7(c):
+        cb = c["cube"][-1]
+        cb["Rd"] = cb["Rd"][:-1]
+        cb["P_lower"] = cb["P_lower"][:-1]
+    controls.append(("NC7_H3a_support_drop", nc7, False))
+
+    # NC8: Corrupt M1 Cholesky witness L entry (fails Gram-residual DD check)
+    def nc8(c):
+        c["M1_witness"]["L"][0][0] += 1 << 40
+    controls.append(("NC8_M1_witness_corrupt", nc8, True))
+
+    passed = 0
+    for name, mutator, fast_skip in controls:
+        mut = copy.deepcopy(cert)
+        mutator(mut)
+        rejected = False
+        reason = ""
+        try:
+            verify_cert(mut, skip_cubes=fast_skip)
+        except Exception as exc:
+            rejected = True
+            reason = str(exc)
+        require(rejected, f"NEGATIVE CONTROL FAILED (unexpectedly accepted): {name}")
+        passed += 1
+        print(f"  [PASS] {name}: rejected ({reason[:72]})")
+    return passed, len(controls)
+
+
+def main():
+    t0 = time.monotonic_ns()
+    here = pathlib.Path(__file__).resolve().parent
+    cert_path = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else here / "cert_c59a_lb_v2.json.gz"
+    with gzip.open(cert_path, "rt", encoding="ascii") as f:
+        cert = json.load(f)
+
+    res = verify_cert(cert, skip_cubes=False)
+    t_cert = (time.monotonic_ns() - t0) // 1_000_000
+    print(f"ACCEPT: C_59a (K_2) >= {res['s'].numerator}/{res['s'].denominator} = {fmt_dec(res['s'], 12)}")
+    print(f"  Degree K = {res['K']} (N = {res['N']} monomials, 1 Main LMI + {res['num_cubes']} sparse cube blocks = {1 + res['num_cubes']} PD blocks)")
+    print(f"  Base radius r0 = {res['r0'].numerator}/{res['r0'].denominator} = {fmt_dec(res['r0'], 15)}")
+    print(f"  Truncation bound B = {res['B'].numerator}/{res['B'].denominator} = {fmt_dec(res['B'], 15)}")
+    print(f"  Base tail T_21(r0) <= {fmt_dec(res['tail_r0'], 15)}, base slack = {fmt_dec(res['slack_r0'], 15)}")
+    print(f"  Rescaled radius s  = {res['s'].numerator}/{res['s'].denominator} = {fmt_dec(res['s'], 15)}, rescaled slack = {fmt_dec(res['slack_s'], 15)}")
+    print(f"  Certificate verification time: {t_cert} ms")
+
+    print("Running planted-error negative controls:")
+    nc_pass, nc_total = run_negative_controls(cert)
+    t_tot = (time.monotonic_ns() - t0) // 1_000_000
+    print(f"ALL CHECKS PASSED ({nc_pass}/{nc_total} negative controls rejected, total time {t_tot} ms)")
+
+
+if __name__ == "__main__":
+    main()

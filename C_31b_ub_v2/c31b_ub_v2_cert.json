@@ -1,0 +1,31 @@
+{
+  "constant": "C_31b",
+  "direction": "upper_bound",
+  "description": "Four-letter Chvatal-Sankoff constant upper bound via lcsuf gap-shortened Covering Lemma on S**^{red}_{7,7} (k=13, j_full=5, single-point split beta=14/25 on d=-6)",
+  "upstream_automaton": {
+    "source": "NW2026-31b on Son2026h S**^{red}_{7,7}",
+    "h": 7,
+    "b": 13,
+    "z_num": 1617,
+    "z_den": 10000,
+    "lam_num": 2762742772,
+    "lam_den": 10000000000
+  },
+  "redistribution": {
+    "a_shift": 1,
+    "k_run": 13,
+    "j_full": 5,
+    "beta_split_num": 14,
+    "beta_split_den": 25
+  },
+  "bounds": {
+    "claimed_ub_num": 677442958670554,
+    "claimed_ub_den": 1000000000000000,
+    "live_tir2026_v2_ub_num": 677442958690899,
+    "live_tir2026_v2_ub_den": 1000000000000000,
+    "nw2026_ub_num": 677442958697,
+    "nw2026_ub_den": 1000000000000,
+    "son2026h_ub_num": 677448147183,
+    "son2026h_ub_den": 1000000000000
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "constant": "C_12a",
+  "name": "Beardwood-Halton-Hammersley planar Euclidean TSP constant (beta_2)",
+  "certified_lb_rational": {
+    "num": 665772260424,
+    "den": 1000000000000,
+    "reduced_num": 83221532553,
+    "reduced_den": 125000000000,
+    "decimal": "0.665772260424"
+  },
+  "certified_ub_rational": {
+    "num": 834219226628,
+    "den": 1000000000000,
+    "reduced_num": 208554806657,
+    "reduced_den": 250000000000,
+    "decimal": "0.834219226628"
+  },
+  "baselines_retained": {
+    "lower_B5_KC2026": "66562728386664149/100000000000000000",
+    "lower_kappa_box": ["53999/100000", "54001/100000"],
+    "lower_a_box": ["7999/100000", "8001/100000"],
+    "upper_g_star_Du2026": "2085559/2500000",
+    "upper_strip_width_W": "49/20"
+  },
+  "lower_bound_parameters": {
+    "k2_radial_shells": 20,
+    "k2_bonus_panels": 40,
+    "k3_u_panels": 16,
+    "k3_v_half_panels": 8,
+    "k3_radial_shells": 10,
+    "k3_bonus_panels": 24,
+    "tail_s_range": [2, 16]
+  },
+  "upper_bound_parameters": {
+    "a_min": "17/20",
+    "a_max": "11/5",
+    "B": "11/10",
+    "slice_r": "29/20",
+    "Delta_G": "8/1",
+    "h0": "17/20",
+    "F_max": "533/68",
+    "K_cool": 29,
+    "L_cool": "493/20",
+    "grids": {
+      "Nb0": 256,
+      "NaL": 96,
+      "NbL": 96,
+      "NaR": 96,
+      "NbR": 96,
+      "Nb_pt": 48,
+      "Nt_ov": 256,
+      "Nz": 128
+    }
+  },
+  "dual_engine_results": {
+    "decimal_1e32": {
+      "lb_total_lo_14d": "0.66577226042417",
+      "lb_k2_lo_14d": "0.00017277430459",
+      "lb_k3_lo_14d": "0.00011717881047",
+      "ub_total_hi_14d": "0.83421922662773",
+      "ub_p_L_lo_12d": "0.004171121906",
+      "ub_p_ub_hi_12d": "0.006648894496",
+      "ub_saving_lo_14d": "0.00000437337227"
+    },
+    "binary_2p110": {
+      "lb_total_lo_14d": "0.66577226042417",
+      "lb_k2_lo_14d": "0.00017277430459",
+      "lb_k3_lo_14d": "0.00011717881047",
+      "ub_total_hi_14d": "0.83421922662773",
+      "ub_p_L_lo_12d": "0.004171121906",
+      "ub_p_ub_hi_12d": "0.006648894496",
+      "ub_saving_lo_14d": "0.00000437337227"
+    }
+  },
+  "targets_beaten": {
+    "live_table_Tir2026_12a": {
+      "lb": "0.6657537",
+      "ub": "0.8342199"
+    },
+    "pr1051_NW2026_12a": {
+      "lb": "0.6657618350",
+      "ub": "0.834219595447"
+    }
+  },
+  "negative_controls": 8
+}

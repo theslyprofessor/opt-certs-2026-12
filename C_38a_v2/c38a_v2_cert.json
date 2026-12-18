@@ -1,0 +1,16 @@
+{
+  "problem": "C_38a",
+  "version": "v2",
+  "description": "Fresh W=17, E=12, WV=16 transfer tables + 96-bit directed-power length transport + exact h=1 non-seam refilling on V_18 for square-lattice SAW connective constant C_38 > 2^64/7005132100000000000 > 5266637/2000000 = 2.6333185",
+  "base_file": "base.json.gz",
+  "base_sha256": "e54988dfa68c5e0d9740a073af1a326ba2e6f27118e79d7eb9ea48491c934590",
+  "fresh_file": "fresh_v2.json.gz",
+  "fresh_sha256": "8b0d60b664e779a6a1b818a0aa5bd511977fdf6cc48748bd98e32b9ed90e698e",
+  "q_new": 7005132100000000000,
+  "claimed_lb": [5266637, 2000000],
+  "f": 66160373471135953,
+  "r_num": 944,
+  "r_den": 1000,
+  "k_stage": 400,
+  "non_seam_lambda": [81, 500]
+}

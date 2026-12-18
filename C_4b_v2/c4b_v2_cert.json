@@ -1,0 +1,40 @@
+{
+  "problem": "C_4b",
+  "description": "Improved all-scale Furstenberg-Sarkozy lower bound C_4b >= 758076588229/1000000000000 = 0.758076588229 via globally optimized (19,23) base + exact i128 2^22-cell doubled retiming and 9-component zero-float budget certification",
+  "alpha": [
+    758076588229,
+    1000000000000
+  ],
+  "budget_den": 10000000000000,
+  "budgets_num": {
+    "3": 1819165706854,
+    "7": 857669125884,
+    "11": 1072016906500,
+    "31": 891339950240,
+    "59": 421398315364,
+    "103": 23625650230,
+    "5,43": 264948012566,
+    "19,23": 681370310621,
+    "binary": 1549231904928
+  },
+  "files": {
+    "source": [
+      "naslund-5a83f417.tex",
+      "4472c9a90c6282fb39e6768929c5a0a6ff28c4ec1f8289c89b4f1e16306881c6"
+    ],
+    "map_215": [
+      "retimed_joint_prime_grid.txt",
+      "37cdae528cd6c720826979727620462c1df364c40a82181d3e581c5a137f95f1"
+    ],
+    "chords_437_gz": [
+      "chords_437_v2.txt.gz",
+      "62d81afcca9618187ea31b3e23c0f9e88c0f3d761dcca546a51be930f96816a7"
+    ],
+    "binary_cert": [
+      "binary-return-final.json",
+      "f5acb83523ae0fd0e5a91513844586038f2784ec692c51f9918a45730a21a7ca"
+    ]
+  },
+  "naslund_archive_sha256": "088f7876b76fd83745932beec88548df796ac02a2c3b66907608c79b721a8295",
+  "binary_depth": 23
+}

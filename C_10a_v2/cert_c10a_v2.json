@@ -1,0 +1,32 @@
+{
+  "constant": "C_10a",
+  "description": "Real Grothendieck constant K_G^R certified upper bound via one-shot 1D Gaussian randomized rounding convex combination R = (1 - p) D + p L",
+  "claimed_upper_bound_rational": "3559332949/2000000000",
+  "claimed_upper_bound_decimal": "1.7796664745",
+  "certified_upper_bound_tight_decimal": "1.7796664744144",
+  "certified_W_R_lower_bound_decimal": "0.882635229340822",
+  "certified_W_D_lower_bound_decimal": "0.882635040047688",
+  "parameters": {
+    "scheme": "one-shot convex combination R = (1 - p) D + p L, d(x) = 0",
+    "tau1": "423/1000",
+    "tau2": "163/50",
+    "tau3": "191/50",
+    "v_dip": "1/4",
+    "p": "15487/20000000000",
+    "j_max": 110,
+    "n_head": 2403,
+    "e_head_nw": "1/1000000000000000",
+    "c4_du": "847012311/1024",
+    "tau_tail": "324531/1000000000000"
+  },
+  "pinned_inputs_sha256": {
+    "du_cert/c10a_v2_physical.json": "ed95945a1f314f4424066a6caf28740a63955a14fc618ca657bd3a40361be1b6",
+    "du_cert/c10a_v2_eng1_p181.json": "ee9cca7c93460020d03d04ac35974d4b6fd594800507cbe8d52365233eea21df",
+    "du_cert/c10a_v2_eng2_p181.json": "460999bb417804c055096a4e7caaa1efcc54bb2ac190924d6c18c18ee90e63fe",
+    "du_cert/c10a_v2_tail.json": "97e5cbb5763ee63fc257b5a99d2eef6cd8c28afb6e4d06649d97eec4cc876eb9",
+    "nw_cert/head_2403.json": "0aff6e7075d8783a5cb0f258c6245128c7a503ae8c966ddd85d09faae8657203"
+  },
+  "verifier_sha256": "4988d3a545e2f3369e46c4b30e5881246ff864b14f93eedc8e8071764f0f2f7b",
+  "negative_controls": "9/9 rejected",
+  "ast_zero_float": true
+}

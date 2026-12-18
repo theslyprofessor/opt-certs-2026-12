@@ -1,0 +1,38 @@
+{
+  "constant": "C_31a",
+  "direction": "lower_bound",
+  "description": "Strict lower bound improvement on the binary Chvatal-Sankoff constant C_31a over [Fra2026] (W=24 balanced corner automaton) via Klein-4 synchronizing local-surgery epoch upgrade",
+  "base_certificate": {
+    "reference": "[Fra2026]",
+    "artifact": "w24.ecert",
+    "sha256": "16e42a929577f3078f8e44824e9aaaad0176c185af7641e28af975b0d784d4b2",
+    "w": 12,
+    "W": 24,
+    "states": 6051259926,
+    "S": 1073741824,
+    "log2_S": 30,
+    "R": 429603489,
+    "rate_numerator": 429603489,
+    "rate_denominator": 536870912,
+    "exact_decimal_29": "0.80019885487854480743408203125"
+  },
+  "surgery_parameters": {
+    "w": 12,
+    "phase1_max_D": 24,
+    "phase1_max_R": 24,
+    "phase1_max_steps": 48,
+    "step2a_overshoot": 1,
+    "step2b_max_D": 24,
+    "step2b_max_R": 24,
+    "step2c_target_R": 25,
+    "M_max": 98,
+    "delta_numerator": 1,
+    "delta_denominator": 316912650057057350374175801343
+  },
+  "certified_bound": {
+    "exact_numerator": 136146780172747886793841379756860556639,
+    "exact_denominator": 170141183460469231731687303715347234816,
+    "decimal_truncated_35": "0.80019885487854480743408203125315544",
+    "decimal_truncated_40": "0.8001988548785448074340820312531554436208"
+  }
+}
