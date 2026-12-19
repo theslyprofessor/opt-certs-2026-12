@@ -1,0 +1,25 @@
+An upper bound for the Spencer discrepancy constant
+Copyright 2026 Evan Sinclair Smith
+
+The original contributions to this standalone project are licensed under
+the Apache License, Version 2.0. See LICENSE. Third-party materials retain
+their own notices and licences.
+
+Proof credit and project direction: Evan Sinclair Smith.
+AI-assisted research, formalization and review using OpenAI Codex.
+AI-assisted port to the Lean module system, packaging and review using
+Anthropic Claude.
+
+The argument follows the variational strategy of Victor Reis and Zhao Song
+(arXiv:2609.34471) and uses the coordinate function, descent and weighted
+rounding of Alex Gu, https://github.com/teorth/optimizationproblems/pull/843.
+Ali Uyar's earlier proof couples rows through a rank-one Hessian correction.
+The theorem statement is written as the final conjunct of G. Du's registered
+statement C10c.c10c_spencer_upper_bound, PALOMAR-2026-12-12-000035.
+No file of those authors is included here.
+
+PalomarTemplate contributors, scripts/check-lean-sources.py and
+scripts/verify-comparator.sh. See licenses/Apache-PalomarTemplate.txt.
+https://github.com/PalomarRegistry/PalomarTemplate/tree/2891de4c48955af824969a263d31b25e7a9a1406
+Copied from https://github.com/evnsnclr/buchi-palomar at 5f62131.
+Thanks to the Lean, Mathlib and independent proof checker contributors.
