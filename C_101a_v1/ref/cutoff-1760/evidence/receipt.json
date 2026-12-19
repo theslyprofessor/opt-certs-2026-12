@@ -1,0 +1,33 @@
+{
+  "system": "Linux",
+  "arch": "aarch64",
+  "lean": "Lean (version 4.32.0, aarch64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "compiler": "8c9756b28d64dab099da31a4c09229a9e6a2ef35",
+  "root": "Statement",
+  "proof_modules": 512,
+  "statement_modules": 1,
+  "prebuilt_project_modules": 0,
+  "checked": [
+    "Independent.all_large",
+    "Proof1760.uniform",
+    "Check101a.cutoff",
+    "Balanced.cutoff1760",
+    "Balanced.threeRow1750",
+    "Private617.Rank.HighDeck.three",
+    "Proof1760.rankApplies",
+    "Private617.Rank.Regions.direct",
+    "FixGraph.Front.Inversion.affEnds",
+    "FixGraph.Front.Replacement.refinedBudget"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "fresh": "leanchecker --verbose --fresh Statement",
+  "result": "PASS",
+  "source_manifest": "b9e474f63919add1465e2f386b4cdcb127253fbd2d802aaf0920b32f2bd354b3",
+  "objects": "2062cd1ca382cf659de91c989c2d07bfc568cbc3732fc9e5dfbd0f96ee5a3462",
+  "runner": "a5eed17bf1726983e3ac991a9974a4e3044cea22ff836933c0c078ee8d6fcd45",
+  "seconds": 2247.6
+}

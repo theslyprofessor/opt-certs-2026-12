@@ -1,0 +1,1247 @@
+Linux aarch64 Lean (version 4.32.0, aarch64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+Empty build directory. Checked source manifest b9e474f63919add1465e2f386b4cdcb127253fbd2d802aaf0920b32f2bd354b3
+lean -j1 -s65536 -DwarningAsError=true -o <output> <source>
+BUILD 1/513 Basic 0.70s
+BUILD 2/513 LowNewArithmetic 1.32s
+BUILD 3/513 RankCosts 1.63s
+'Private617.Rank.markedThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.dualThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.priceCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.shiftedMissError' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.principalCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.secondPrincipal' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 4/513 LowNewChain 1.92s
+'Private617.tail_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.raw_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 5/513 LowTailSwitch 2.10s
+'Balanced.third_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.high_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 6/513 RankEndpoints 2.74s
+'Private617.Rank.envelopeOfScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.failureBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.ownerStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.failureAtCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.priceBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.priceInterpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 7/513 RankOwners 4.00s
+'Private617.Rank.highPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.highPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.rateQuarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.rateNinth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.rateEnvelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.rateTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.rateGroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.ownerCaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 8/513 HighRate 4.42s
+'FixGraph.Front.Route.Rate.applies' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 9/513 RankSubset 5.06s
+'Private617.Rank.subsetAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.envelopeOfSubsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 10/513 LowTry1760Plan 5.18s
+BUILD 11/513 RatRows 5.33s
+'FixGraph.Front.Replacement.qRestrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 12/513 Bonus 8.06s
+'FixGraph.Front.Extension.rationalBonus' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 13/513 ContactPeak 9.22s
+'FixGraph.Front.Extension.contactPeak' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 14/513 Corners 9.62s
+'FixGraph.Front.Replacement.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 15/513 HighSlope 9.93s
+'FixGraph.Front.Route.slopeBill' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 16/513 RankRows 10.18s
+'Private617.Rank.rowsEnvelope' depends on axioms: [propext, choice, Quot.sound]
+'Private617.Rank.incidentGain' depends on axioms: [propext, choice, Quot.sound]
+BUILD 17/513 RankDirect 10.67s
+'Private617.Rank.directCross' depends on axioms: [propext, choice, Quot.sound]
+'Private617.Rank.fromMissed' depends on axioms: [propext, choice, Quot.sound]
+BUILD 18/513 RankWeights 10.98s
+'Private617.Rank.weightedEnvelope' depends on axioms: [propext, choice, Quot.sound]
+'Private617.Rank.creditNonneg' depends on axioms: [propext, choice, Quot.sound]
+BUILD 19/513 RankTerms 11.58s
+'Private617.Rank.fromIntegerReserve' depends on axioms: [propext, choice, Quot.sound]
+BUILD 20/513 Scalar 12.26s
+'Private617.Rank.principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.aggregateCrossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.priceSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.finalObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.slab' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 21/513 RankBridge 12.92s
+'Private617.Rank.rejectDirect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.rejectSlab' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.ordinaryPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 22/513 RankBill 13.22s
+'Private617.Rank.receiverUpper' depends on axioms: [propext, choice, Quot.sound]
+'Private617.Rank.receivePayment' depends on axioms: [propext, choice, Quot.sound]
+'Private617.Rank.aggregateOrdinary' depends on axioms: [propext, choice, Quot.sound]
+BUILD 23/513 RankCap 13.70s
+'Private617.Rank.capAtFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.directAtFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.coversGet' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 24/513 SquareCosts 14.21s
+'FixGraph.Front.Inversion.keepLists' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 25/513 Turan 14.69s
+BUILD 26/513 Support 14.99s
+BUILD 27/513 Aggregate 15.16s
+'FixGraph.Front.Replacement.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.aggregateFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.contactMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 28/513 Count 15.41s
+BUILD 29/513 GreedyService 15.59s
+'FixGraph.Front.Replacement.recount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.greedyService' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 30/513 PairChoice 15.80s
+'FixGraph.Front.Replacement.fixAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.pairChoice' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 31/513 PrivateRows 15.99s
+BUILD 32/513 Rigidity 16.41s
+BUILD 33/513 Repair 16.66s
+FixGraph.repair_bound {V C : Type} [FixGraph.Space V] [FixGraph.Space C] (H D : FixGraph.Edges V)
+  (G : C → FixGraph.Graph V) (T : V → Prop) (a r : Int) (ha : 2 ≤ a) (hr : 1 ≤ r) (order : FixGraph.num V = a * r)
+  (reg : ∀ (x : V), FixGraph.degree H x = FixGraph.num C * (a - 1)) (indep : ∀ (x y : V), T x → T y → ¬H.e x y)
+  (inside : ∀ (x y : V), D.e x y → T x ∧ T y) (paint : FixGraph.Paint (FixGraph.union H D) G)
+  (alpha : ∀ (i : C), FixGraph.cap (G i) (FixGraph.allV V) r) (blocked : ¬FixGraph.Resolves H C a) :
+  2 * a ≤ FixGraph.twiceEdges D ∧ 2 * (a - 1) ≤ FixGraph.size (FixGraph.centers H D)
+'FixGraph.repair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.turan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.System.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.System.transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 34/513 Moments 16.94s
+BUILD 35/513 Secant 17.41s
+'FixGraph.Front.secant' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 36/513 Line 17.64s
+'FixGraph.Front.existsLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 37/513 Exceptions 17.96s
+'FixGraph.Front.exceptionCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 38/513 Pivot 18.21s
+'FixGraph.Front.picked' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 39/513 Reduced 18.56s
+'FixGraph.Front.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 40/513 LowNewRanked 18.92s
+'FixGraph.Front.rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 41/513 LowNewColouring 19.16s
+'FixGraph.Front.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 42/513 LowNewCrossings 19.57s
+'FixGraph.Front.missedProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 43/513 LowNewContacts 20.30s
+'FixGraph.Front.coldClique' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 44/513 LowNewMass 20.61s
+BUILD 45/513 LowNewOwners 21.07s
+BUILD 46/513 LowNewPayment 21.36s
+'FixGraph.Front.cellBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 47/513 LowNewSeed 21.63s
+'FixGraph.Front.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.firstDeficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 48/513 LowNewTrade 21.87s
+'FixGraph.Front.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.pairCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.trade' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 49/513 LowNewHighBlock 22.21s
+'FixGraph.Front.Route.highBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 50/513 LowNewHighScale 22.60s
+'FixGraph.Front.Route.groupBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 51/513 LowNewRoute 23.07s
+'FixGraph.Front.Route.allocate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Route.minOwnerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Route.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Route.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 52/513 LowNewHighPay 23.30s
+'FixGraph.Front.Route.highPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 53/513 LowNewPackFee 23.56s
+'FixGraph.Front.Route.packFee' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 54/513 LowNewRankCalibrate 24.00s
+'Private617.Rank.calibratedGates' depends on axioms: [propext, choice, Quot.sound]
+BUILD 55/513 LowNewRevenue 24.31s
+'FixGraph.Front.Route.rawQuota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Route.unavoidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 56/513 LowNewAllHigh 24.61s
+'FixGraph.Front.Route.ownerPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Route.rowMoney' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 57/513 LowNewRankRoute 24.94s
+'Private617.Rank.routedEnvelope' depends on axioms: [propext, choice, Quot.sound]
+'Private617.Rank.routedCross' depends on axioms: [propext, choice, Quot.sound]
+BUILD 58/513 LowNewTariff 25.17s
+'FixGraph.Front.Route.totalFees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Route.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 59/513 LowNewVolume 25.55s
+'FixGraph.Front.Route.rawCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Route.crossScaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 60/513 LowNewRankActual 25.95s
+'Private617.Rank.actualFailure' depends on axioms: [propext, choice, Quot.sound]
+'Private617.Rank.actualCap' depends on axioms: [propext, choice, Quot.sound]
+'Private617.Rank.tollBalance' depends on axioms: [propext, choice, Quot.sound]
+'Private617.Rank.reserveEq' depends on axioms: [propext, choice, Quot.sound]
+BUILD 61/513 LowTry1760Block10 26.26s
+'Proof1760.group10' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 62/513 LowNewRankUse 26.66s
+'Private617.Rank.MissGuard.coarse' depends on axioms: [propext, choice, Quot.sound]
+'Private617.Rank.MissGuard.error' depends on axioms: [propext, choice, Quot.sound]
+'Private617.Rank.actualEnvelope' depends on axioms: [propext, choice, Quot.sound]
+'Private617.Rank.actualCross' depends on axioms: [propext, choice, Quot.sound]
+BUILD 63/513 LowNewRankGates 27.27s
+'Private617.Rank.boxGate' depends on axioms: [propext, choice, Quot.sound]
+BUILD 64/513 LowNewRankPayment 27.65s
+'Private617.Rank.costEnvelope' depends on axioms: [propext, choice, Quot.sound]
+'Private617.Rank.payOrdinary' depends on axioms: [propext, choice, Quot.sound]
+BUILD 65/513 LowNewRankSlope 28.61s
+'Private617.Rank.tightSlope' depends on axioms: [propext, choice, Quot.sound]
+'Private617.Rank.slopeError' depends on axioms: [propext, choice, Quot.sound]
+'Private617.Rank.actualLight' depends on axioms: [propext, choice, Quot.sound]
+'Private617.Rank.actualHeavy' depends on axioms: [propext, choice, Quot.sound]
+BUILD 66/513 LowNewRankTotals 28.94s
+'Private617.Rank.ordinaryBalance' depends on axioms: [propext, choice, Quot.sound]
+'Private617.Rank.ordinaryPayment' depends on axioms: [propext, choice, Quot.sound]
+'Private617.Rank.totalCross' depends on axioms: [propext, choice, Quot.sound]
+BUILD 67/513 LowNewRankClass 29.43s
+'Private617.Rank.boundClass' depends on axioms: [propext, choice, Quot.sound]
+'Private617.Rank.Holds.costPiece' depends on axioms: [propext, choice, Quot.sound]
+BUILD 68/513 LowNewRankBand 29.73s
+'Private617.Rank.Regions.lightBudget' depends on axioms: [propext, choice, Quot.sound]
+'Private617.Rank.thresholdBand' depends on axioms: [propext, choice, Quot.sound]
+BUILD 69/513 LowNewRankBase 30.01s
+'Private617.Rank.simpleOwner' depends on axioms: [propext, choice, Quot.sound]
+'Private617.Rank.Regions.pricedOwner' depends on axioms: [propext, choice, Quot.sound]
+BUILD 70/513 LowNewOwnerBounds 30.32s
+'Private617.Rank.highOwner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.classSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 71/513 LowNewRankFee 30.85s
+'Private617.Rank.directPrice' depends on axioms: [propext, choice, Quot.sound]
+BUILD 72/513 LowNewRankPlan 31.45s
+'Private617.Rank.Regions.envelope' depends on axioms: [propext, choice, Quot.sound]
+'Private617.Rank.Regions.direct' depends on axioms: [propext, choice, Quot.sound]
+BUILD 73/513 LowNewRankSplit 31.86s
+'Private617.Rank.splitTerminal' depends on axioms: [propext, choice, Quot.sound]
+'Private617.Rank.actualSplit' depends on axioms: [propext, choice, Quot.sound]
+BUILD 74/513 LowNewRankDiscount 32.40s
+'Private617.Rank.Regions.discounted' depends on axioms: [propext, choice, Quot.sound]
+'Private617.Rank.Regions.paymentAt' depends on axioms: [propext, choice, Quot.sound]
+BUILD 75/513 LowNewRankReturn 32.79s
+'Private617.Rank.Regions.repay' depends on axioms: [propext, choice, Quot.sound]
+BUILD 76/513 LowNewRankBox 33.07s
+'Private617.Rank.Regions.splitAtFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.boxImpossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 77/513 LowNewPlanFee 33.55s
+'Private617.Rank.verifiedPlan' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 78/513 LowHighRankCells000 37.06s
+BUILD 79/513 LowHighRankCells001 40.33s
+BUILD 80/513 LowTry1760Block11 50.64s
+'Proof1760.group11' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 81/513 LowHighRankCells002 52.95s
+BUILD 82/513 LowHighRankCells003 63.26s
+BUILD 83/513 LowHighRankCells004 70.08s
+BUILD 84/513 LowTry1760Block15 73.02s
+'Proof1760.group15' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 85/513 LowHighRankCells005 77.13s
+BUILD 86/513 LowHighRankCells006 83.62s
+BUILD 87/513 LowHighRankCells007 85.38s
+BUILD 88/513 LowTry1760Block16 91.44s
+'Proof1760.group16' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 89/513 LowHighRankCells008 94.47s
+BUILD 90/513 LowHighRankCells009 104.33s
+BUILD 91/513 LowTry1760Block17 114.48s
+'Proof1760.group17' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 92/513 LowHighRankCells010 119.17s
+BUILD 93/513 LowHighRankCells011 127.81s
+BUILD 94/513 LowHighRankCells012 133.89s
+BUILD 95/513 LowTry1760Block18 134.94s
+'Proof1760.group18' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 96/513 LowHighRankCells013 139.19s
+BUILD 97/513 LowHighRankCells014 147.30s
+BUILD 98/513 LowTry1760Block19 152.92s
+'Proof1760.group19' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 99/513 LowHighRankCells015 154.61s
+BUILD 100/513 LowHighRankCells016 162.22s
+BUILD 101/513 LowHighRankCells017 171.90s
+BUILD 102/513 LowTry1760Block20 172.06s
+'Proof1760.group20' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 103/513 LowHighRankCells018 178.07s
+BUILD 104/513 LowHighRankCells019 189.24s
+BUILD 105/513 LowTry1760Block21 194.19s
+'Proof1760.group21' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 106/513 LowHighRankCells020 199.72s
+BUILD 107/513 LowHighRankCells021 207.98s
+BUILD 108/513 LowTry1760Block22 214.37s
+'Proof1760.group22' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 109/513 LowHighRankCells022 217.10s
+BUILD 110/513 LowHighRankCells023 225.98s
+BUILD 111/513 LowHighRankCells024 229.71s
+BUILD 112/513 LowHighRankCells025 232.93s
+BUILD 113/513 LowHighRankCells026 236.61s
+BUILD 114/513 LowTry1760Block23 237.76s
+'Proof1760.group23' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 115/513 LowHighRankCells027 237.81s
+BUILD 116/513 LowHighRankDeck 238.78s
+'Private617.Rank.HighDeck.leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.HighDeck.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 117/513 LowHighRankResult 239.46s
+'Private617.Rank.HighDeck.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 118/513 LowHighRankCover 245.59s
+BUILD 119/513 LowNewRankCells000 248.84s
+BUILD 120/513 LowNewRankCells001 255.36s
+BUILD 121/513 LowNewRankCells002 265.26s
+BUILD 122/513 LowTry1760Block24 265.98s
+'Proof1760.group24' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 123/513 LowNewRankCells003 277.30s
+BUILD 124/513 LowNewRankCells004 288.04s
+BUILD 125/513 LowTry1760Block26 293.53s
+'Proof1760.group26' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 126/513 LowNewRankCells005 295.75s
+BUILD 127/513 LowNewRankCells006 303.39s
+BUILD 128/513 LowNewRankCells007 312.07s
+BUILD 129/513 LowNewRankCells008 318.68s
+BUILD 130/513 LowTry1760Block28 322.04s
+'Proof1760.group28' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 131/513 LowNewRankCells009 325.24s
+BUILD 132/513 LowNewRankCells010 331.41s
+BUILD 133/513 LowNewRankCells011 339.26s
+BUILD 134/513 LowNewRankCells012 351.78s
+BUILD 135/513 LowTry1760Block30 357.12s
+'Proof1760.group30' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 136/513 LowNewRankCells013 363.14s
+BUILD 137/513 LowNewRankCells014 372.11s
+BUILD 138/513 LowNewRankCells015 383.82s
+BUILD 139/513 LowTry1760Block9 392.87s
+'Proof1760.group9' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 140/513 LowNewRankCells016 396.16s
+BUILD 141/513 LowTry1760Block0 409.55s
+'Proof1760.group0' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 142/513 LowTry1760Block12 416.82s
+'Proof1760.group12' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 143/513 LowTry1760Block1 422.49s
+'Proof1760.group1' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 144/513 LowTry1760Block2 434.25s
+'Proof1760.group2' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 145/513 LowTry1760Block13 435.58s
+'Proof1760.group13' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 146/513 LowTry1760Block3 447.06s
+'Proof1760.group3' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 147/513 LowTry1760Block14 456.83s
+'Proof1760.group14' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 148/513 LowTry1760Block4 462.60s
+'Proof1760.group4' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 149/513 LowTry1760Block5 475.41s
+'Proof1760.group5' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 150/513 LowTry1760Block25 476.84s
+'Proof1760.group25' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 151/513 LowNewRankCells017 482.80s
+BUILD 152/513 LowNewRankCells018 487.83s
+BUILD 153/513 LowNewRankCells019 493.02s
+BUILD 154/513 LowTry1760Block27 494.93s
+'Proof1760.group27' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 155/513 LowNewRankCells020 497.24s
+BUILD 156/513 LowNewRankCells021 502.02s
+BUILD 157/513 LowNewRankCells022 504.34s
+BUILD 158/513 LowNewRankCells023 504.66s
+BUILD 159/513 LowNewRankDeck 505.14s
+'Private617.Rank.Deck.leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.Deck.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 160/513 LowNewRankResult 505.58s
+'Private617.Rank.Deck.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.Deck.seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 161/513 LowNewRankCover 510.18s
+BUILD 162/513 LowThreeRow1750 510.41s
+Balanced.threeRow1750 {V C : Type} [FixGraph.Space V] [FixGraph.Space C] (c : V → V → C)
+  (sym : ∀ (x y : V), c x y = c y x) (r : Nat) (hr : 1750 ≤ r) (n : FixGraph.num V = ↑r * ↑r + 1)
+  (colors : FixGraph.num C = ↑r) (bad : ¬FixGraph.Front.Omission c r) :
+  ∃ j P b,
+    FixGraph.Front.Frame (FixGraph.Front.layer c sym j) P ↑r ∧
+      FixGraph.Front.Ranking P (fun i => ↑r - FixGraph.size (FixGraph.Front.sole (FixGraph.Front.layer c sym j) P i)) r
+          b ∧
+        Private617.rawSum b r < ↑r ∧
+          417 * (↑r - 1) < 1000 * Private617.rawSum b 3 ∧
+            1000 * (Private617.rawSum b r - Private617.rawSum b 3) < 583 * (↑r - 1)
+'Balanced.threeRow1750' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 163/513 LowTry1760Marked 510.67s
+'FixGraph.Front.markedBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 164/513 LowTry1760Excess 510.97s
+'FixGraph.Front.excessTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.excessBottom' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 165/513 LowTry1760MinimumParts 511.25s
+'FixGraph.Front.Inversion.minimizeDebt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.LeastDebt.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 166/513 LowTry1760PivotEnergy 511.54s
+'FixGraph.Front.Inversion.pivotEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 167/513 LowTry1760AssignEnergy 511.74s
+'FixGraph.Front.Inversion.chooseSmallest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.blockSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.assignmentCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 168/513 LowTry1760Prescribed 512.10s
+'FixGraph.Front.Extension.rowFallback' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 169/513 LowTry1760Block29 512.19s
+'Proof1760.group29' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 170/513 LowTry1760Fallback 512.32s
+'FixGraph.Front.Extension.fromArrivals' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 171/513 LowTry1760Promote 512.62s
+'FixGraph.Front.promoted' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 172/513 LowTry1760PickRow 513.00s
+'FixGraph.Front.pickRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 173/513 LowTry1760Relabel 513.23s
+'FixGraph.Front.Inversion.LeastDebt.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 174/513 LowTry1760RestoreParts 513.44s
+'FixGraph.Front.Inversion.IsSplit.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.restoreParts' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 175/513 LowTry1760SecantGap 513.89s
+'FixGraph.Front.gapNecessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 176/513 LowTry1760Endpoints 514.38s
+'FixGraph.Front.intervalTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 177/513 LowTry1760CapBasics 514.77s
+'FixGraph.Front.Replacement.blendCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 178/513 LowTry1760BandScalar 515.44s
+'FixGraph.Front.Replacement.bandSimple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.bandClones' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 179/513 LowTry1760CapLong 516.74s
+'FixGraph.Front.Replacement.longImproved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.longOrdinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 180/513 LowTry1760CapShort 517.38s
+'FixGraph.Front.Replacement.shortPrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 181/513 LowTry1760BlockedTau 517.93s
+'FixGraph.Front.Extension.blockedTauWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 182/513 LowTry1760BlockedKnot 518.81s
+'FixGraph.Front.Extension.actualKnot' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 183/513 LowTry1760BlockedSlope 520.45s
+'FixGraph.Front.Extension.interceptBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 184/513 LowTry1760BlockedEstimate 521.37s
+'FixGraph.Front.Extension.unitSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.perSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.actualSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 185/513 LowTry1760ListEnds 522.37s
+'FixGraph.Front.Inversion.oneEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.twoEnds' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 186/513 LowTry1760BandLine 522.62s
+BUILD 187/513 LowTry1760LineEnds 523.67s
+'FixGraph.Front.Inversion.clippedEnds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.freeEnds' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 188/513 LowTry1760ChoiceLine 523.97s
+'FixGraph.Front.Inversion.lowerFold' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 189/513 LowTry1760Attained 524.50s
+'FixGraph.Front.Inversion.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 190/513 LowTry1760RemnantLines 524.89s
+'FixGraph.Front.Extension.UpLines.convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 191/513 LowTry1760RemnantTerm 525.89s
+'FixGraph.Front.Extension.scaledLines' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 192/513 LowTry1760ResidualRatio 526.33s
+'FixGraph.Front.Extension.ratioControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Controlled.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 193/513 LowTry1760ResidualAt 526.85s
+'FixGraph.Front.Extension.controlCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 194/513 LowTry1760ResidualWeighted 527.59s
+'FixGraph.Front.Extension.weightedRebate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.aggregateResidual' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 195/513 LowTry1760RowTest 528.28s
+'FixGraph.Front.rowTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.rowRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 196/513 LowTry1760Residual 528.64s
+'FixGraph.Front.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 197/513 LowTry1760Replacement 528.88s
+'FixGraph.Front.Replacement.liftFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.frozenCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.stoppedExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 198/513 LowTry1760ConflictCost 529.20s
+'FixGraph.Front.Replacement.mark_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.cost_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.mark_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.cost_causes' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 199/513 LowTry1760CopyCap 529.40s
+'FixGraph.Front.Replacement.legalFromMisses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.copyCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 200/513 LowTry1760FinishDemand 529.59s
+'FixGraph.Front.Extension.finishDemand' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 201/513 LowTry1760Freeze 529.98s
+'FixGraph.Front.Replacement.billTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.sampledExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 202/513 LowTry1760Block31 530.19s
+'Proof1760.group31' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 203/513 LowTry1760LoadPrice 530.25s
+'FixGraph.Front.Replacement.scoreBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 204/513 LowTry1760ColumnPrice 530.51s
+'FixGraph.Front.Replacement.columnBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.rowPriceEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.scoreRowPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.columnExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 205/513 LowTry1760OfferLimit 530.66s
+'FixGraph.Front.Replacement.offerLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 206/513 LowTry1760SimplexLists 531.12s
+'FixGraph.Front.Inversion.makeMixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.LossMixture.sumLE' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 207/513 LowTry1760SimplexRates 532.47s
+'FixGraph.Front.Inversion.LossMixture.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.LossMixture.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 208/513 LowTry1760SimplexCost 532.91s
+'FixGraph.Front.Inversion.LossMixture.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.Priced.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.LossMixture.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 209/513 LowTry1760SmallLists 533.69s
+'FixGraph.Front.Inversion.shorten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.listSelection' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 210/513 LowTry1760PartVolume 534.00s
+'FixGraph.Front.Inversion.IsSplit.account' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.IsSplit.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.surplusBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 211/513 LowTry1760GreedyDebt 534.37s
+'FixGraph.Front.Inversion.greedyDebt' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 212/513 LowTry1760HeavySheet 534.77s
+'FixGraph.Front.Extension.Pool.part' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 213/513 LowTry1760InitialDebt 535.01s
+'FixGraph.Front.Inversion.markedPartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 214/513 LowTry1760JointCosts 535.33s
+'FixGraph.Front.Inversion.IsSplit.jointMin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.subsetGaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 215/513 LowTry1760LossSheet 535.77s
+'FixGraph.Front.Extension.Pool.lossAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Pool.oneAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 216/513 LowTry1760TrimRank 535.95s
+'FixGraph.Front.Inversion.trimRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.noShortLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 217/513 LowTry1760TwoLists 536.14s
+'FixGraph.Front.Inversion.twoLists' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 218/513 LowTry1760FirstTwo 536.29s
+'FixGraph.Front.Inversion.firstTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 219/513 LowTry1760ZeroTerms 536.81s
+'FixGraph.Front.Replacement.zeroGuards' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.zeroTerms' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 220/513 LowTry1760TermBounds 537.31s
+'FixGraph.Front.Replacement.improvedBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.ordinaryBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 221/513 Slack 537.88s
+BUILD 222/513 Strong 538.45s
+FixGraph.repair_strong {V C : Type} [FixGraph.Space V] [FixGraph.Space C] (H D : FixGraph.Edges V)
+  (G : C → FixGraph.Graph V) (T : V → Prop) (a r : Int) (ha : 2 ≤ a) (hr : 1 ≤ r) (order : FixGraph.num V = a * r)
+  (reg : ∀ (x : V), FixGraph.degree H x = FixGraph.num C * (a - 1)) (indep : ∀ (x y : V), T x → T y → ¬H.e x y)
+  (inside : ∀ (x y : V), D.e x y → T x ∧ T y) (paint : FixGraph.Paint (FixGraph.union H D) G)
+  (alpha : ∀ (i : C), FixGraph.cap (G i) (FixGraph.allV V) r) (blocked : ¬FixGraph.Resolves H C a) :
+  2 * a ≤ FixGraph.twiceEdges D ∧
+    (a - 1) * (a - 1) * FixGraph.num C ≤ FixGraph.size (FixGraph.centers H D) * (FixGraph.num C - 1) ∧
+      (a - 1) * (a - 1) * FixGraph.twiceEdges D ≤ FixGraph.size (FixGraph.centers H D) * (FixGraph.twiceEdges D - 2)
+'FixGraph.repair_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.System.h2' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 223/513 Counting 538.72s
+BUILD 224/513 LowTry1760PrefixService 539.02s
+'FixGraph.Front.Replacement.prefixFunds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.service' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.prefixExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 225/513 LowTry1760HeavyResidual 539.42s
+'FixGraph.Front.Replacement.throughBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.heavyCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.heavyExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 226/513 LowTry1760AffineVolume 539.82s
+'FixGraph.Front.Replacement.layerTangents' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 227/513 LowTry1760ConstructW 540.13s
+'FixGraph.Front.Inversion.constructW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.Removed.prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 228/513 LowTry1760Denominator 540.34s
+'FixGraph.Front.Replacement.payRational' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 229/513 LowTry1760ReserveSlot 540.49s
+'FixGraph.Front.Replacement.slotTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 230/513 LowTry1760BlockedService 540.64s
+'FixGraph.Front.Replacement.serveBlocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 231/513 LowTry1760ClearService 540.85s
+'FixGraph.Front.Replacement.rationalService' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 232/513 LowTry1760ReturnCopies 540.99s
+'FixGraph.Front.Inversion.returnCopies' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 233/513 LowTry1760Primary 541.13s
+'FixGraph.Front.Extension.primarySplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.primaryDebt' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 234/513 LowTry1760SparseW 541.54s
+'FixGraph.Front.Inversion.sharpQuota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.closeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 235/513 LowTry1760ArrivalBudget 541.83s
+'FixGraph.Front.Extension.forcedDemand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.allowBonus' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 236/513 LowTry1760QuotaCore 542.27s
+'FixGraph.Front.Extension.Core.credits' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 237/513 LowTry1760Issue 542.81s
+'FixGraph.Front.Extension.issue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Earned.floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 238/513 LowTry1760Collected 543.02s
+'FixGraph.Front.Extension.issueAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 239/513 LowTry1760HeavyCredit 544.25s
+'FixGraph.Front.Extension.heavyIssue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.heavyContact' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 240/513 LowTry1760HeavyPool 544.87s
+'FixGraph.Front.Extension.poolOfSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.heavyPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 241/513 LowTry1760AssignedWidth 546.65s
+'FixGraph.Front.Extension.outsideWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 242/513 LowTry1760LightCredit 547.60s
+'FixGraph.Front.Extension.fullIssue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.discountIssue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.enlargedCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 243/513 LowTry1760ServeMass 548.06s
+'FixGraph.Front.Extension.Served.simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 244/513 LowTry1760StopW 549.51s
+'FixGraph.Front.Inversion.stopW' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 245/513 LowTry1760Block32 549.75s
+'Proof1760.group32' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 246/513 LowTry1760DiscountCore 550.44s
+'FixGraph.Front.Extension.floorMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.surplusDeduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.actualReserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 247/513 LowTry1760LightGuard 551.21s
+'FixGraph.Front.Extension.lightGuard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.LightGuard.savings' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 248/513 LowTry1760PrefixW 551.80s
+'FixGraph.Front.Inversion.prefixData' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 249/513 LowTry1760CountW 552.30s
+'FixGraph.Front.Inversion.exactW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.sumBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 250/513 LowTry1760CountRows 552.50s
+'FixGraph.Front.Inversion.countRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 251/513 LowTry1760BalanceW 553.79s
+'FixGraph.Front.Inversion.Removed.delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.lowWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 252/513 LowTry1760PaymentThreshold 554.48s
+'FixGraph.Front.Extension.chooseThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 253/513 LowTry1760DiscountBridge 555.17s
+'FixGraph.Front.Extension.assignmentUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.discountWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 254/513 LowTry1760LightOffers 555.90s
+'FixGraph.Front.Extension.lightOffer' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 255/513 LowTry1760DemandLedger 556.41s
+'FixGraph.Front.Extension.demandLedger' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 256/513 LowTry1760LightPeak 557.05s
+'FixGraph.Front.Extension.Ledger.lightClip' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 257/513 LowTry1760OrdinarySkip 557.52s
+'FixGraph.Front.Extension.blockAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Blocking.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 258/513 LowTry1760ResidualGuards 558.83s
+'FixGraph.Front.Extension.Chosen.upperDiscount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.regularOfRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 259/513 LowTry1760ResidualBill 559.64s
+'FixGraph.Front.Extension.basicBill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.discBill' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 260/513 LowTry1760OrdinaryBill 559.97s
+'FixGraph.Front.Extension.Ledger.ordinaryBill' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 261/513 LowTry1760RemnantEnvelope 560.46s
+'FixGraph.Front.Extension.discountLines' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 262/513 LowTry1760RemnantConvex 560.69s
+'FixGraph.Front.Extension.remnantConvex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.remnantMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 263/513 LowTry1760RemnantOrigin 560.98s
+'FixGraph.Front.Extension.remnantZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 264/513 LowTry1760StrongConstruct 561.50s
+'FixGraph.Front.Inversion.strongConstructW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.strongStopW' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 265/513 LowTry1760SpecialRows 561.83s
+'FixGraph.Front.Extension.singleSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.pairSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.countSpecials' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 266/513 LowTry1760TouchSet 562.22s
+'FixGraph.Front.Inversion.touchSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.touchTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 267/513 LowTry1760UnionCaps 562.57s
+'FixGraph.Front.Replacement.unionCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 268/513 LowTry1760UnionRows 562.78s
+BUILD 269/513 LowTry1760BinaryPrice 563.07s
+'FixGraph.Front.Replacement.binaryPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 270/513 LowTry1760MixPrice 563.52s
+'FixGraph.Front.Replacement.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 271/513 LowTry1760CutEnds 564.11s
+'FixGraph.Front.Inversion.cutEnds' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 272/513 LowTry1760FeeEnds 565.33s
+'FixGraph.Front.Inversion.feeEnds' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 273/513 LowTry1760FlexRates 565.83s
+'FixGraph.Front.Inversion.LossMixture.jensen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.LossMixture.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.LossMixture.flexTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 274/513 LowTry1760LineProduct 566.62s
+'FixGraph.Front.Inversion.crossScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 275/513 LowTry1760NormProduct 567.50s
+'FixGraph.Front.Inversion.normProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 276/513 LowTry1760Portions 567.93s
+'FixGraph.Front.Replacement.portions' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 277/513 LowTry1760AllPortions 568.62s
+'FixGraph.Front.Replacement.portionsAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 278/513 LowTry1760Copies 568.94s
+'FixGraph.Front.Replacement.scaleDebt' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 279/513 LowTry1760CopyPrice 569.42s
+'FixGraph.Front.Replacement.copyPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 280/513 LowTry1760CopySlopes 569.78s
+'FixGraph.Front.Replacement.slopeCopies' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 281/513 LowTry1760LocalCopies 570.07s
+'FixGraph.Front.Replacement.lowCopies' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 282/513 LowTry1760Packed 570.34s
+'FixGraph.Front.Replacement.poolDelta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.poolBeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 283/513 LowTry1760RawExpense 570.99s
+'FixGraph.Front.Inversion.scaleCharge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.lineToBill' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 284/513 LowTry1760Block33 571.13s
+'Proof1760.group33' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 285/513 LowTry1760ExpenseCases 572.40s
+'FixGraph.Front.Inversion.twoExpense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.threeExpense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.fourExpense' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 286/513 LowTry1760ExpenseRule 573.03s
+'FixGraph.Front.Inversion.selectLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.simpleLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 287/513 LowTry1760ScaleFee 573.71s
+'FixGraph.Front.Replacement.feeScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.extractFee' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 288/513 LowTry1760BandPrice 574.07s
+'FixGraph.Front.Replacement.simpleOutput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.cloneOutput' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 289/513 LowTry1760ScalePrice 574.31s
+'FixGraph.Front.Replacement.priceNormalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.priceLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 290/513 LowTry1760CopyCharge 574.53s
+'FixGraph.Front.Replacement.weightedCopies' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 291/513 LowTry1760NormPrice 575.09s
+'FixGraph.Front.Replacement.unionEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 292/513 LowTry1760Selector 575.33s
+'FixGraph.Front.Replacement.averageClasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 293/513 LowTry1760SpecialSquare 575.97s
+'FixGraph.Front.Inversion.completeShifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.specialQuad' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 294/513 LowTry1760SpecialCount 576.82s
+'FixGraph.Front.Inversion.specialCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.specialCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 295/513 LowTry1760SpecialPrice 578.10s
+'FixGraph.Front.Inversion.specialPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.directPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 296/513 LowTry1760Subunion 578.71s
+'FixGraph.Front.Replacement.linkedGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 297/513 LowTry1760Clan 579.10s
+'FixGraph.Front.Replacement.cOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.cTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 298/513 LowTry1760FeeGraph 579.49s
+'FixGraph.Front.Replacement.chargedFee' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 299/513 LowTry1760GlobalFee 579.98s
+'FixGraph.Front.Replacement.globalFee' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 300/513 LowTry1760BinCosts 580.54s
+'FixGraph.Front.Replacement.binCosts' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 301/513 LowTry1760RestoreFee 580.87s
+'FixGraph.Front.Replacement.backScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.restoreFee' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 302/513 LowTry1760BandReturn 581.37s
+'FixGraph.Front.Replacement.rawReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.binRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 303/513 LowTry1760TierProducts 582.76s
+'FixGraph.Front.Inversion.secondTier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.Tier.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.Tier.own' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 304/513 LowTry1760TouchRate 583.50s
+'FixGraph.Front.Inversion.touchLight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.touchSplitRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 305/513 LowTry1760TouchWhole 584.40s
+'FixGraph.Front.Inversion.touchOneRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.touchTwoRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 306/513 LowTry1760UnionExcess 584.77s
+'FixGraph.Front.Replacement.weightedExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 307/513 LowTry1760PaidGraph 585.06s
+'FixGraph.Front.Replacement.pricedGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 308/513 LowTry1760MarkedPrices 585.44s
+'FixGraph.Front.Inversion.markedPrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 309/513 LowTry1760WeightedRows 585.97s
+'FixGraph.Front.Replacement.weightedUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 310/513 LowTry1760BundleMean 586.29s
+'FixGraph.Front.Replacement.BundleLaw.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 311/513 LowTry1760BundleChoice 586.56s
+'FixGraph.Front.Replacement.bundleChoice' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 312/513 LowTry1760BundleSafe 586.86s
+'FixGraph.Front.Replacement.safeBundle' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 313/513 LowTry1760FlowBill 587.22s
+'FixGraph.Front.Inversion.flowTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.flowPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 314/513 LowTry1760HeavyWeights 587.55s
+'FixGraph.Front.Replacement.tierMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 315/513 LowTry1760MixedBlocks 587.85s
+'FixGraph.Front.Replacement.mixedUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 316/513 LowTry1760LightWeights 588.15s
+'FixGraph.Front.Replacement.lightTotals' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 317/513 LowTry1760OfferCharge 588.38s
+'FixGraph.Front.Replacement.offerScore' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 318/513 LowTry1760OfferEdges 588.59s
+'FixGraph.Front.Replacement.crossingCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 319/513 LowTry1760OfferSample 588.83s
+'FixGraph.Front.Replacement.sampleOffers' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 320/513 LowTry1760DuoOffer 589.03s
+'FixGraph.Front.Replacement.Duo.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 321/513 LowTry1760SingleList 589.59s
+'FixGraph.Front.Extension.nearMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 322/513 LowTry1760AssignedRows 590.55s
+'FixGraph.Front.Extension.Ledger.spentCases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Ledger.assignedWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 323/513 LowTry1760TierPrice 591.17s
+'FixGraph.Front.Replacement.tierPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 324/513 LowTry1760Block34 591.31s
+'Proof1760.group34' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 325/513 LowTry1760TierCost 591.62s
+'FixGraph.Front.Inversion.Charges.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 326/513 LowTry1760TierSchedules 592.27s
+'FixGraph.Front.Inversion.Charges.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.Charges.solo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.Charges.own' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 327/513 LowTry1760Seven 592.50s
+BUILD 328/513 LowTry1760ChordRate 593.52s
+'FixGraph.Front.Extension.alongDiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Falling.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 329/513 LowTry1760SevenChord 593.84s
+'FixGraph.Front.Extension.sevenChord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.weakenPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 330/513 LowTry1760AssignedLow 594.57s
+'FixGraph.Front.Extension.lowMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 331/513 LowTry1760SevenCosts 595.28s
+'FixGraph.Front.Inversion.SevenRates.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 332/513 LowTry1760SevenCaps 595.74s
+'FixGraph.Front.Inversion.SevenCaps.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.SevenCaps.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 333/513 LowTry1760SevenQuote 596.76s
+'FixGraph.Front.Inversion.SevenCaps.chosen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.SevenCaps.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 334/513 LowTry1760AssignQuote 596.89s
+BUILD 335/513 LowTry1760AssignPoint 598.02s
+'FixGraph.Front.Inversion.SevenCaps.assigned' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 336/513 LowTry1760AssignedInterpolation 598.86s
+'FixGraph.Front.Extension.AssignedPass.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 337/513 LowTry1760AssignedCurve 599.51s
+'FixGraph.Front.Extension.AssignedBoth.across' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.AssignedBoth.credits' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 338/513 LowTry1760AssignedMinimum 600.17s
+'FixGraph.Front.Extension.AssignedPass.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 339/513 LowTry1760HeavyRead 600.67s
+'FixGraph.Front.Extension.heavyRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 340/513 LowTry1760TierTransfer 601.16s
+'FixGraph.Front.Inversion.Charges.pairPass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.Charges.soloPass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.Charges.ownPass' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 341/513 LowTry1760FlowLayers 601.76s
+'FixGraph.Front.Inversion.OriginPrice.bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.OriginPrice.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 342/513 LowTry1760FlowActual 602.12s
+'FixGraph.Front.Inversion.rawCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.jointExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.rawPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 343/513 LowTry1760FlowDone 602.39s
+'FixGraph.Front.Inversion.priceActual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.passedOffers' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 344/513 LowTry1760FlowCorners 602.71s
+'FixGraph.Front.Inversion.FixedPool.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 345/513 LowTry1760Origins 603.16s
+'FixGraph.Front.Inversion.Service.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.shortService' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 346/513 LowTry1760FlowPair 603.49s
+'FixGraph.Front.Inversion.pairPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.pairCorners' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 347/513 LowTry1760PairFlow 603.82s
+'FixGraph.Front.Inversion.LossMixture.corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.LossMixture.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 348/513 LowTry1760SevenType 611.19s
+'FixGraph.Front.Inversion.feeExpand' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 349/513 LowTry1760SevenSources 611.99s
+'FixGraph.Front.Inversion.applyPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 350/513 LowTry1760SevenLists 612.47s
+'FixGraph.Front.Inversion.sevenBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 351/513 LowTry1760SlotDirect 613.10s
+'FixGraph.Front.Inversion.directOrigin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.directFlow' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 352/513 LowTry1760Block35 613.74s
+'Proof1760.group35' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 353/513 LowTry1760SlotInterpolation 613.90s
+'FixGraph.Front.Extension.interpolateScores' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 354/513 LowTry1760TouchFlow 614.19s
+'FixGraph.Front.Inversion.channelSym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.channelSingle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.channelDouble' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 355/513 LowTry1760FlowCouple 614.77s
+'FixGraph.Front.Inversion.noCouple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.coupleFlow' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 356/513 LowTry1760FlowLone 615.14s
+'FixGraph.Front.Inversion.loneBill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.specialFlow' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 357/513 LowTry1760TouchRows 615.39s
+'FixGraph.Front.Inversion.laneHeavy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.laneSingle' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 358/513 LowTry1760TouchReady 615.78s
+'FixGraph.Front.Inversion.LightPrice.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.LightPrice.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 359/513 LowTry1760PairQuote 615.95s
+BUILD 360/513 LowTry1760SlotDecode 616.20s
+'FixGraph.Front.Inversion.pairDecoded' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 361/513 LowTry1760TouchCount 617.07s
+'FixGraph.Front.Inversion.LightPrice.atMostOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.LightPrice.atMostTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 362/513 LowTry1760LightSplit 617.47s
+'FixGraph.Front.Inversion.specialSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.cappedLand' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 363/513 LowTry1760TouchOffer 617.78s
+'FixGraph.Front.Inversion.LightPrice.soloFlow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.LightPrice.duoFlow' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 364/513 LowTry1760UniformChoices 618.06s
+'FixGraph.Front.Replacement.uniformLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.uniformCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 365/513 LowTry1760ActiveLists 618.34s
+'FixGraph.Front.Replacement.slotDuo' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 366/513 LowTry1760SlotLoss 618.65s
+'FixGraph.Front.Replacement.unservedBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.listAvailable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.listFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 367/513 LowTry1760SlotExposure 618.96s
+'FixGraph.Front.Replacement.Slots.directCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.Slots.idleCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 368/513 LowTry1760SlotMass 619.33s
+'FixGraph.Front.Replacement.slotMassLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.slotFlowEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 369/513 LowTry1760ServedAtoms 619.69s
+'FixGraph.Front.Extension.massOfSlots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.serveActual' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 370/513 LowTry1760SlotColumns 619.99s
+'FixGraph.Front.Replacement.Slots.columnBill' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 371/513 LowTry1760SlotFinish 620.20s
+'FixGraph.Front.Replacement.slotFinish' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 372/513 LowTry1760SlotFocus 620.40s
+'FixGraph.Front.Replacement.slotRawNN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.Slots.focus' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 373/513 LowTry1760ReadyOffers 620.79s
+'FixGraph.Front.Inversion.ReadyOffers.flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.ReadyOffers.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 374/513 LowTry1760LightRates 621.05s
+'FixGraph.Front.Inversion.Allocation.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 375/513 LowTry1760FlatCharge 621.67s
+'FixGraph.Front.Inversion.Allocation.flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 376/513 LowTry1760PlainOffers 621.95s
+'FixGraph.Front.Inversion.ReadyOffers.minToll' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 377/513 LowTry1760PairOffers 622.53s
+'FixGraph.Front.Inversion.ReadyOffers.pairOffers' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 378/513 LowTry1760SevenEdge 622.99s
+'FixGraph.Front.Inversion.edgeSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 379/513 LowTry1760SevenGraph 623.52s
+'FixGraph.Front.Inversion.ReadyOffers.sevenCaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 380/513 LowTry1760SevenAssigned 624.13s
+'FixGraph.Front.Inversion.ReadyOffers.assignedOffers' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 381/513 LowTry1760SevenWindow 624.75s
+'FixGraph.Front.Inversion.ListWindow.guarantee' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 382/513 LowTry1760SevenService 625.15s
+'FixGraph.Front.Inversion.listsAfter' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 383/513 LowTry1760NearOffers 625.98s
+'FixGraph.Front.Inversion.ReadyOffers.nearOffers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.ReadyOffers.highWrapper' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 384/513 LowTry1760SlotRisk 626.46s
+'FixGraph.Front.Replacement.Slots.riskBill' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 385/513 LowTry1760SpecialShare 627.06s
+'FixGraph.Front.Extension.sharedBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.lightLost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Ledger.specialShare' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 386/513 LowTry1760SlotChord 627.82s
+'FixGraph.Front.Extension.peakWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.chordPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 387/513 LowTry1760SlotResidual 628.54s
+'FixGraph.Front.Extension.residualChord' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 388/513 LowTry1760SlotTransition 628.89s
+'FixGraph.Front.Extension.pairPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.pairTransition' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 389/513 LowTry1760UpperChord 629.47s
+'FixGraph.Front.Extension.uniformScore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.chargeBlend' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 390/513 LowTry1760WholeCharge 629.93s
+'FixGraph.Front.Inversion.Allocation.completeCharge' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 391/513 LowTry1760WindowCurve 630.62s
+'FixGraph.Front.Extension.Curve.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Curve.onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 392/513 LowTry1760ContactCost 631.18s
+'FixGraph.Front.Extension.Curve.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Curve.between' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 393/513 LowTry1760NearRange 632.66s
+'FixGraph.Front.Extension.Near.byLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Near.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 394/513 LowTry1760NearWidth 633.76s
+'FixGraph.Front.Extension.Near.byWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 395/513 LowTry1760UpperRange 634.36s
+'FixGraph.Front.Extension.Curve.summitAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Curve.summitEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 396/513 LowTry1760Height 635.01s
+'FixGraph.Front.Extension.Height.lowEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Height.highEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 397/513 LowTry1760HeightApply 635.77s
+'FixGraph.Front.Extension.Height.lowPass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Height.highPass' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 398/513 LowTry1760WindowDemand 636.20s
+'FixGraph.Front.Extension.windowDemand' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 399/513 LowTry1760ZeroLoad 636.74s
+'FixGraph.Front.Replacement.prefixRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 400/513 LowTry1760AffineAllowance 638.06s
+'FixGraph.Front.Replacement.prefixAffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 401/513 LowTry1760ResidualWindow 638.34s
+'FixGraph.Front.Replacement.removedUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 402/513 LowTry1760MinimumWindow 638.70s
+'FixGraph.Front.Inversion.minimumWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 403/513 LowTry1760FirstWindow 639.20s
+'FixGraph.Front.Inversion.firstWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 404/513 LowTry1760Block7 639.50s
+'Proof1760.group7' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 405/513 LowTry1760TightLoad 639.62s
+'FixGraph.Front.Replacement.tightPrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.tightMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 406/513 LowTry1760RefineEstimate 640.27s
+'FixGraph.Front.Replacement.refinedBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 407/513 LowTry1760TightGraph 640.71s
+'FixGraph.Front.Replacement.tightGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 408/513 LowTry1760FeedbackCopies 641.36s
+'FixGraph.Front.Replacement.feedbackCopies' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 409/513 PairCosts 641.58s
+'FixGraph.Front.Extension.rowsRect' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 410/513 LowTry1760UnblockedBill 641.89s
+'FixGraph.Front.Extension.Ledger.unblockedBill' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 411/513 LowTry1760RemnantRisk 642.18s
+'FixGraph.Front.Extension.Ledger.remnantRisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 412/513 Sweep 642.66s
+BUILD 413/513 FullDegree 643.17s
+'FixGraph.Front.fullDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 414/513 LowTry1760EnergyBudget 643.48s
+'FixGraph.Front.Inversion.bestEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 415/513 LowTry1760CopyBill 643.84s
+'FixGraph.Front.Inversion.copyBill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.noExtraDebt' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 416/513 LowTry1760HomeBounds 644.13s
+'FixGraph.Front.Inversion.homeDebts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.homeBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 417/513 LowTry1760CopyPeaks 644.41s
+'FixGraph.Front.Inversion.copyPeaks' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 418/513 LowTry1760CopyJoint 644.98s
+'FixGraph.Front.Inversion.copyJoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 419/513 LowTry1760CopyPlain 645.31s
+'FixGraph.Front.Inversion.copyPlain' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 420/513 LowTry1760CopyLists 645.68s
+'FixGraph.Front.Inversion.copyLists' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 421/513 LowTry1760KeepActual 645.94s
+'FixGraph.Front.Inversion.keepActual' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 422/513 LowTry1760LineGraph 646.14s
+BUILD 423/513 LowTry1760PointData 646.89s
+'FixGraph.Front.Inversion.LineGraph.pointData' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 424/513 LowTry1760RatePivot 647.50s
+'FixGraph.Front.Replacement.copyPivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 425/513 LowTry1760BandWitness 647.84s
+'FixGraph.Front.Replacement.bandWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.simpleWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 426/513 LowTry1760RateBill 648.39s
+'FixGraph.Front.Replacement.billScaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 427/513 LowTry1760RateGaps 649.10s
+'FixGraph.Front.Replacement.signedBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 428/513 LowTry1760RateFrame 649.80s
+'FixGraph.Front.Replacement.RateFrame.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.RateFrame.greedy' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 429/513 LowTry1760BasePrice 650.15s
+'FixGraph.Front.Replacement.RateFrame.basePrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 430/513 LowTry1760FrameSetup 650.96s
+'FixGraph.Front.Replacement.toFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 431/513 LowTry1760AdvanceWindow 651.35s
+'FixGraph.Front.Replacement.feedbackStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 432/513 LowTry1760Offers 651.73s
+'FixGraph.Front.Replacement.bothOffers' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 433/513 LowTry1760RateReturn 652.17s
+'FixGraph.Front.Replacement.RateFrame.clip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.RateFrame.dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 434/513 LowTry1760Remaining 652.66s
+'FixGraph.Front.Extension.remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 435/513 LowTry1760SelectedCost 652.95s
+'FixGraph.Front.Inversion.Selected.expenses' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 436/513 LowTry1760CostLines 653.54s
+'FixGraph.Front.Inversion.LineGraph.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.LineGraph.lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 437/513 LowTry1760StarScalar 654.38s
+'FixGraph.Front.Replacement.starEndpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 438/513 LowTry1760RateFirst 655.05s
+'FixGraph.Front.Replacement.RateFrame.simpleRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.RateFrame.firstPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 439/513 LowTry1760RateBands 655.50s
+'FixGraph.Front.Replacement.RateFrame.bandPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 440/513 LowTry1760RateStar 655.77s
+'FixGraph.Front.Replacement.RateFrame.starPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 441/513 LowTry1760SpendTwice 656.07s
+'FixGraph.Front.Replacement.spendTwice' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 442/513 LowTry1760LockRow 656.29s
+'FixGraph.Front.lockRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 443/513 LowTry1760Pressure 656.74s
+'FixGraph.Front.Extension.pressureOfLock' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 444/513 LowTry1760DebitLaw 657.76s
+'FixGraph.Front.Extension.Pressure.lossLines' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 445/513 LowTry1760BlockedRate 657.98s
+BUILD 446/513 LowTry1760BlockedLoads 658.45s
+'FixGraph.Front.Extension.combineShort' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 447/513 LowTry1760ChargedPrefix 659.08s
+'FixGraph.Front.Extension.Pressure.chargeUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Pressure.shortCharged' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 448/513 LowTry1760BlockedPrice 660.35s
+'FixGraph.Front.Extension.Pressure.blockedPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Pressure.blockedLossNN' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 449/513 LowTry1760BlockedShort 661.49s
+'FixGraph.Front.Extension.shortService' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 450/513 LowTry1760LongLine 662.44s
+'FixGraph.Front.Extension.Chord.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.lineBasic' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 451/513 LowTry1760Block8 663.28s
+'Proof1760.group8' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 452/513 LowTry1760LongShape 663.59s
+'FixGraph.Front.Extension.Shape.fullPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.makeShape' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 453/513 LowTry1760Block36 685.08s
+'Proof1760.group36' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 454/513 LowTry1760Block37 689.98s
+'Proof1760.group37' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 455/513 LowTry1760Block38 730.90s
+'Proof1760.group38' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 456/513 LowTry1760Block39 748.33s
+'Proof1760.group39' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 457/513 LowTry1760LongCaps 750.09s
+'FixGraph.Front.Extension.Shape.absCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Shape.unitCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Shape.affineCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 458/513 LowTry1760LongTerms 752.30s
+'FixGraph.Front.Extension.markedRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Marked.terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.discountedTerms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Marked.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 459/513 LowTry1760LongBlocked 753.06s
+'FixGraph.Front.Extension.Pressure.longBlocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.longRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 460/513 LowTry1760PressureSkip 753.50s
+'FixGraph.Front.Extension.Ledger.remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Pressure.chooseBlocking' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.bothCaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 461/513 LowTry1760PressureRisk 753.81s
+'FixGraph.Front.Extension.Pressure.unaryRisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 462/513 LowTry1760ShortBlocked 755.75s
+'FixGraph.Front.Extension.Pressure.shortBlocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 463/513 LowTry1760ShortestShare 756.37s
+'FixGraph.Front.Extension.Pressure.shortestShare' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 464/513 LowTry1760OneShare 756.85s
+'FixGraph.Front.Extension.Pressure.heavyShare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Pressure.assignedShare' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 465/513 LowTry1760PairShare 757.18s
+'FixGraph.Front.Extension.Pressure.pairShare' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 466/513 LowTry1760SlotQuota 757.70s
+'FixGraph.Front.Extension.BlockedRate.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Marked.service' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 467/513 LowTry1760SlotBudget 758.96s
+'FixGraph.Front.Extension.markedCapOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.serviceSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 468/513 LowTry1760Wanted 759.85s
+'FixGraph.Front.Extension.Pressure.wanted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Needed.crash' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 469/513 LowTry1760PairMass 760.57s
+'FixGraph.Front.Extension.Ledger.pairMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 470/513 LowTry1760PriceReal 761.38s
+'FixGraph.Front.Extension.Pressure.pairEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 471/513 LowTry1760Block6 762.31s
+'Proof1760.group6' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 472/513 LowTry1760CostBridge 763.82s
+'FixGraph.Front.Extension.Pressure.pairCosts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Pressure.oneCosts' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 473/513 LowTry1760SlotLabels 764.17s
+'FixGraph.Front.Extension.Needed.slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Needed.conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 474/513 LowTry1760SlotBridge 764.86s
+'FixGraph.Front.Extension.mixedFloors' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 475/513 LowTry1760SlotClose 765.53s
+'FixGraph.Front.Extension.Needed.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 476/513 LowTry1760SlotPair 767.04s
+'FixGraph.Front.Extension.Pressure.pairBoth' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 477/513 LowTry1760SlotService 767.70s
+'FixGraph.Front.Extension.restingService' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 478/513 LowTry1760SlotPayment 768.67s
+'FixGraph.Front.Extension.Pressure.paidRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 479/513 LowTry1760SlotReady 769.15s
+'FixGraph.Front.Extension.PaidRun.ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.PaidRun.crossingNN' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 480/513 LowTry1760SlotSettle 769.80s
+'FixGraph.Front.Extension.Pressure.settle' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 481/513 LowTry1760TouchReal 770.59s
+'FixGraph.Front.Extension.Pressure.lightPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 482/513 LowTry1760SlotAllocation 771.33s
+'FixGraph.Front.Extension.Pressure.serviceCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Pressure.allocate' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 483/513 LowTry1760SlotAssign 771.93s
+'FixGraph.Front.Extension.Pressure.assign' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 484/513 LowTry1760FullBlocks 772.63s
+'FixGraph.Front.Extension.Pressure.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 485/513 LowTry1760SlotSingle 773.08s
+BUILD 486/513 LowTry1760AssignedPosting 773.91s
+'FixGraph.Front.Extension.assignedPosting' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 487/513 LowTry1760AssignedScale 775.24s
+'FixGraph.Front.Extension.assignedScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.assignedPick' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 488/513 LowTry1760AssignedService 776.04s
+'FixGraph.Front.Extension.Pressure.assignedSpend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Pressure.assignedEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 489/513 LowTry1760Schedule 777.48s
+'Proof1760.rankApplies' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 490/513 LowTry1760SlotPlan 778.11s
+'FixGraph.Front.Extension.Pressure.planSingle' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 491/513 LowTry1760HeavySeats 779.13s
+'FixGraph.Front.Extension.Pressure.singleSeats' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Pressure.singleCeiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Pressure.heavyAbove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Pressure.seatsAfter' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 492/513 LowTry1760SlotFinishOne 779.59s
+'FixGraph.Front.Extension.SinglePlan.settle' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 493/513 LowTry1760SeatsClose 780.84s
+'FixGraph.Front.Extension.Pressure.closeNear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Pressure.closeHigh' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 494/513 LowTry1760SlotAssignedOffers 781.20s
+'FixGraph.Front.Extension.SinglePlan.assignedOffers' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 495/513 LowTry1760FastInputs 781.30s
+'FixGraph.Front.Extension.withPrices.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.withPrices.named' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 496/513 LowTry1760AssignedApply 781.63s
+'FixGraph.Front.Extension.Pressure.assignedWith' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 497/513 LowTry1760FastPair 781.77s
+'FixGraph.Front.Extension.doublesNamed' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 498/513 LowTry1760SlotQuoted 782.18s
+'FixGraph.Front.Extension.pairAcceptance' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 499/513 LowTry1760SlotReadA 782.22s
+'FixGraph.Front.Extension.readAtSound' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 500/513 LowTry1760SlotApply 782.76s
+'FixGraph.Front.Extension.Pressure.pairApply' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 501/513 LowTry1760FastSingles 783.07s
+'FixGraph.Front.Extension.lightsNamed' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 502/513 LowTry1760SlotResolve 783.26s
+'FixGraph.Front.Extension.Pressure.pairImpossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 503/513 LowTry1760SlotEndpoints 783.50s
+'FixGraph.Front.Extension.finalChecks' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 504/513 LowTry1760SlotAssigned 783.96s
+'FixGraph.Front.Extension.assignedChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.heavyChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 505/513 LowTry1760AssignedResolve 784.43s
+'FixGraph.Front.Extension.Pressure.assignedImpossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 506/513 LowTry1760LowTests 784.76s
+'FixGraph.Front.Extension.Pressure.tall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Pressure.lowTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Extension.Pressure.highTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 507/513 LowTry1760AssignedReduction 784.91s
+'FixGraph.Front.Extension.Pressure.afterAssigned' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 508/513 LowTry1760HeavySingleton 785.25s
+'FixGraph.Front.Extension.Pressure.heavySingleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 509/513 LowTry1760NoLock 785.70s
+'FixGraph.Front.Extension.noLock' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 510/513 LowTry1760Closed 786.49s
+'Balanced.cutoff1760' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 511/513 LowTry1760Uniform 787.11s
+'Proof1760.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 512/513 LowTry1760Match 787.71s
+'Check101a.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD 513/513 Statement 788.18s
+Independent.all_large (r : Nat) (hr : 1760 ≤ r) (paint : { e // e.fst < e.snd } → Fin r) :
+  ∃ A,
+    A.Nodup ∧
+      A.length = r + 1 ∧
+        (List.filter (fun j => Decidable.decide (∃ x, x ∈ A ∧ ∃ y, y ∈ A ∧ ∃ h, paint ⟨(x, y), h⟩ = j))
+              (List.finRange r)).length ≤
+          r - 1
+'Independent.all_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof1760.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check101a.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.cutoff1760' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.threeRow1750' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.HighDeck.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof1760.rankApplies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Private617.Rank.Regions.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Inversion.affEnds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixGraph.Front.Replacement.refinedBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker --verbose --fresh Statement
+replaying Statement with --fresh
+PASS 512 proof modules, statement, 10 axiom reports, fresh replay
