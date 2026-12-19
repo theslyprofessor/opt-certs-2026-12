@@ -1,0 +1,6 @@
+AST audit: asserts=0, float_literals=0, float_calls=0
+mahler_hi = 0.25185465819917967948
+int_hi    = 4.403430199119980e-6 panels={'zero': 4474, 'pos': 5626, 'mix': 2853, 'total_panels': 12953, 'max_depth': 11}
+total_hi  = 0.25185906162937879946
+target    = 0.25185920000000000000 (39353/156250)
+verdict   = PASS (109.8s)

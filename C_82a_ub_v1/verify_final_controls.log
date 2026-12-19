@@ -1,0 +1,10 @@
+AST audit: asserts=0, float_literals=0, float_calls=0
+CONTROL REJECTED [1/8] non_monic_denom: denominator 0 is not monic (lc=2)
+CONTROL REJECTED [2/8] deg_sum_mismatch: degree sum mismatch: sum m_j deg(R_j) = 999999952 != D = 999999953
+CONTROL REJECTED [3/8] degA_ge_D: deg(A)/D >= 1: sum q_num*deg = 1852932233762489 >= D*q_den = 1048575949668352
+CONTROL REJECTED [4/8] non_coprime_pair: non-coprime pair: numerator 0, denominator 0
+CONTROL REJECTED [5/8] zero_weight_num: numerator 0 q_num must be a positive integer
+CONTROL REJECTED [6/8] zero_mult_denom: denominator 0 mult must be a positive integer
+CONTROL REJECTED [7/8] zero_numerator: numerator 0 has zero leading coefficient
+CONTROL REJECTED [8/8] over_claimed_target: bound 0.251864860743246262 is NOT strictly below target 629623/2500000
+CONTROLS ALL PASSED: 8/8 rejected

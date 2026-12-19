@@ -1,0 +1,10 @@
+ARB384 UB PASS: c82_upper_final.json
+  Target exact       : 25185883/100000000 = 0.251858830000000
+  D exact            : 999999952 (3 monic denoms, 32 nums)
+  deg(A)/D exact     : 0.9260023116 (< 1)
+  Coprime pairs (H3) : 96/96 exact gcd = 1
+  Mahler part (384b) : [0.251854658199179679 +/- 4.82e-19]
+  Integral ub (256b) : [4.16657998156e-6 +/- 4.33e-18]
+  Certified B_ub     : [0.251858824779161244 +/- 1.96e-19]
+  Margin below target: -[5.2208388e-9 +/- 4.39e-17]
+  Panels verified    : 177268 (zero=8328, pos=168940, max_depth=26) in 221.96s
