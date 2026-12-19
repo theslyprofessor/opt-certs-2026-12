@@ -1,0 +1,26 @@
+{
+  "problem": "C_3a",
+  "title": "Gyarmati-Hennecart-Ruzsa sum-difference constant lower bound (v3)",
+  "construction": "2nd-level nested projection M_2 = {A*x + B*y : x, y in M_1} of M_1 = {a1*s + b1*t : s, t in S_0} at extended cutoff U = 250, with pure-72 modulus B = 72*194 = 13968 and <4,5>-aligned shift A = B - 5 = 13963, followed by Bertrand-prime cyclic compression and V = 2U dilation",
+  "parameters": {
+    "U": 250,
+    "gaps": [1, 2, 3, 6, 7, 11],
+    "a1": 71,
+    "b1": 72,
+    "w1": 16081466450610438,
+    "w2": 16088727277398987,
+    "A": 13963,
+    "B": 13968,
+    "tau_den": 100000000000000000,
+    "Theta_num": 1214181425095974291494,
+    "Theta_den": 1000000000000000000000,
+    "N": 100000000000000000000000000000000000
+  },
+  "comparisons": {
+    "live_See2026_3ae_exact_num": 1545116727794664022,
+    "live_See2026_3ae_exact_den": 1272558363897332011,
+    "live_See2026_3ae_decimal": "1.214181425095974291357341479...",
+    "prev_Tir2026_3a_certified": "1.21418142509597427",
+    "this_certified": "1.214181425095974291494"
+  }
+}
