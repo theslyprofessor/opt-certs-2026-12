@@ -1,0 +1,256 @@
+{
+  "constant": "C_42a",
+  "direction": "lower_bound",
+  "version": "v3",
+  "bound_rational": "5043/10000",
+  "bound_decimal": "0.5043",
+  "live_record_beaten": {
+    "reference": "NW2026-42aJ",
+    "value": "0.50391",
+    "strict_gain": "0.00039",
+    "margin_above_half_gain_pct": "9.97"
+  },
+  "parameters": {
+    "q_num": 5043,
+    "q_den": 10000,
+    "c_num": 9652,
+    "c_den": 10000,
+    "t_max_micro": 6082,
+    "harmonic_alpha": "5/8",
+    "harmonic_lambda": "41/500",
+    "scale_shift": 40,
+    "h_sos_B0_hundredths": [
+      24,
+      36,
+      44,
+      56
+    ],
+    "m2_coupled_B0_hundredths": [
+      48,
+      58,
+      68
+    ],
+    "m2_coupled_c": "11/20",
+    "m2_coupled_lambda": "1/4",
+    "m2_coupled_variance_coeff": "1/25"
+  },
+  "tree_stats": {
+    "num_slabs": 23,
+    "total_leaves": 3379950,
+    "rule_counts": {
+      "R0": 85387,
+      "R1": 132,
+      "R2": 18305,
+      "R3": 3276126
+    },
+    "max_depth": 47
+  },
+  "slabs": [
+    {
+      "index": 0,
+      "t_lo_micro": 0,
+      "t_hi_micro": 600,
+      "iHi_scaled_2_40": 121229867,
+      "vLo_scaled_2_40": 491261455321,
+      "vHi_scaled_2_40": 545836451723
+    },
+    {
+      "index": 1,
+      "t_lo_micro": 600,
+      "t_hi_micro": 1200,
+      "iHi_scaled_2_40": 367498204,
+      "vLo_scaled_2_40": 488294130949,
+      "vHi_scaled_2_40": 549301749502
+    },
+    {
+      "index": 2,
+      "t_lo_micro": 1200,
+      "t_hi_micro": 1800,
+      "iHi_scaled_2_40": 703073406,
+      "vLo_scaled_2_40": 485573397781,
+      "vHi_scaled_2_40": 552541658000
+    },
+    {
+      "index": 3,
+      "t_lo_micro": 1800,
+      "t_hi_micro": 2400,
+      "iHi_scaled_2_40": 1114044200,
+      "vLo_scaled_2_40": 483042572747,
+      "vHi_scaled_2_40": 555609623822
+    },
+    {
+      "index": 4,
+      "t_lo_micro": 2400,
+      "t_hi_micro": 2900,
+      "iHi_scaled_2_40": 1507999265,
+      "vLo_scaled_2_40": 481050872875,
+      "vHi_scaled_2_40": 558061250166
+    },
+    {
+      "index": 5,
+      "t_lo_micro": 2900,
+      "t_hi_micro": 3300,
+      "iHi_scaled_2_40": 1854328115,
+      "vLo_scaled_2_40": 479522544106,
+      "vHi_scaled_2_40": 559964994557
+    },
+    {
+      "index": 6,
+      "t_lo_micro": 3300,
+      "t_hi_micro": 3650,
+      "iHi_scaled_2_40": 2178877567,
+      "vLo_scaled_2_40": 478227075372,
+      "vHi_scaled_2_40": 561594124251
+    },
+    {
+      "index": 7,
+      "t_lo_micro": 3650,
+      "t_hi_micro": 3950,
+      "iHi_scaled_2_40": 2472404775,
+      "vLo_scaled_2_40": 477144839121,
+      "vHi_scaled_2_40": 562966052219
+    },
+    {
+      "index": 8,
+      "t_lo_micro": 3950,
+      "t_hi_micro": 4200,
+      "iHi_scaled_2_40": 2727489384,
+      "vLo_scaled_2_40": 476261320852,
+      "vHi_scaled_2_40": 564093509597
+    },
+    {
+      "index": 9,
+      "t_lo_micro": 4200,
+      "t_hi_micro": 4400,
+      "iHi_scaled_2_40": 2938248176,
+      "vLo_scaled_2_40": 475565778855,
+      "vHi_scaled_2_40": 564985820413
+    },
+    {
+      "index": 10,
+      "t_lo_micro": 4400,
+      "t_hi_micro": 4560,
+      "iHi_scaled_2_40": 3111056747,
+      "vLo_scaled_2_40": 475016210911,
+      "vHi_scaled_2_40": 565693820343
+    },
+    {
+      "index": 11,
+      "t_lo_micro": 4560,
+      "t_hi_micro": 4700,
+      "iHi_scaled_2_40": 3265282425,
+      "vLo_scaled_2_40": 474540151502,
+      "vHi_scaled_2_40": 566309238981
+    },
+    {
+      "index": 12,
+      "t_lo_micro": 4700,
+      "t_hi_micro": 4820,
+      "iHi_scaled_2_40": 3399690910,
+      "vLo_scaled_2_40": 474135561724,
+      "vHi_scaled_2_40": 566833816634
+    },
+    {
+      "index": 13,
+      "t_lo_micro": 4820,
+      "t_hi_micro": 4940,
+      "iHi_scaled_2_40": 3536122374,
+      "vLo_scaled_2_40": 473734076409,
+      "vHi_scaled_2_40": 567355780729
+    },
+    {
+      "index": 14,
+      "t_lo_micro": 4940,
+      "t_hi_micro": 5050,
+      "iHi_scaled_2_40": 3662944755,
+      "vLo_scaled_2_40": 473368705418,
+      "vHi_scaled_2_40": 567832018037
+    },
+    {
+      "index": 15,
+      "t_lo_micro": 5050,
+      "t_hi_micro": 5160,
+      "iHi_scaled_2_40": 3791435588,
+      "vLo_scaled_2_40": 473005813735,
+      "vHi_scaled_2_40": 568306181465
+    },
+    {
+      "index": 16,
+      "t_lo_micro": 5160,
+      "t_hi_micro": 5270,
+      "iHi_scaled_2_40": 3921580552,
+      "vLo_scaled_2_40": 472645343177,
+      "vHi_scaled_2_40": 568778325978
+    },
+    {
+      "index": 17,
+      "t_lo_micro": 5270,
+      "t_hi_micro": 5380,
+      "iHi_scaled_2_40": 4053365748,
+      "vLo_scaled_2_40": 472287237756,
+      "vHi_scaled_2_40": 569248504446
+    },
+    {
+      "index": 18,
+      "t_lo_micro": 5380,
+      "t_hi_micro": 5500,
+      "iHi_scaled_2_40": 4198986242,
+      "vLo_scaled_2_40": 471899211416,
+      "vHi_scaled_2_40": 569759243902
+    },
+    {
+      "index": 19,
+      "t_lo_micro": 5500,
+      "t_hi_micro": 5630,
+      "iHi_scaled_2_40": 4358906732,
+      "vLo_scaled_2_40": 471481875453,
+      "vHi_scaled_2_40": 570310046567
+    },
+    {
+      "index": 20,
+      "t_lo_micro": 5630,
+      "t_hi_micro": 5770,
+      "iHi_scaled_2_40": 4533623407,
+      "vLo_scaled_2_40": 471035864391,
+      "vHi_scaled_2_40": 570900399285
+    },
+    {
+      "index": 21,
+      "t_lo_micro": 5770,
+      "t_hi_micro": 5920,
+      "iHi_scaled_2_40": 4723662582,
+      "vLo_scaled_2_40": 470561831181,
+      "vHi_scaled_2_40": 571529778011
+    },
+    {
+      "index": 22,
+      "t_lo_micro": 5920,
+      "t_hi_micro": 6082,
+      "iHi_scaled_2_40": 4932174101,
+      "vLo_scaled_2_40": 470054202437,
+      "vHi_scaled_2_40": 572205978448
+    }
+  ],
+  "artifacts": {
+    "verifier": {
+      "file": "verify_c42a_v3.py",
+      "sha256": "ba58e0fa4240c82b2ff541d8483b611d0f8dd910c235751161e8a0d0b418fd11"
+    },
+    "certificate_gz": {
+      "file": "cert_5043_10000.txt.gz",
+      "size_bytes": 24602934,
+      "sha256": "dbae746b704a58a98ae28650a5709707fad960f0e8b8293478cba5051655bd41"
+    },
+    "certificate_raw": {
+      "size_bytes": 109892201,
+      "sha256": "41c7c03767dd1e8f4f1b9bfdddddac733bd53a3dd43420931054ecbcbb379e2f"
+    }
+  },
+  "audit": {
+    "ast_floats": 0,
+    "ast_banned_imports": 0,
+    "ast_true_divisions": 0,
+    "ast_asserts": 0,
+    "negative_controls_rejected": "10/10"
+  }
+}
