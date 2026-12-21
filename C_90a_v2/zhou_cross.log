@@ -1,0 +1,13 @@
+Alternate middle and tail 0.0011789266514513 0.0000513192673037
+Binary sums over 10^12 567059530547 335239692338
+Checked 269392 incompatible sets and 182571 pair / 163883 pressure capacities
+Credits by (pairs, pressure arcs) in units of 10^-17 [((1, 2), 61204737676001), ((1, 4), 19048341456586), ((3, 0), 289013), ((3, 3), 4939120674836), ((3, 4), 4873162480472)]
+Mod-4 lower 0.0009006536257690
+enumerated root count 13723431
+slope upper numerator 518324856367
+saving lower numerator 3119129302717
+scale 100000000000
+Alternate finite upper 0.8362984693396780
+Initial and future contributions before correction 1.0008233789062114
+Final upper 0.9999227252804424
+PASS: alternate components, shared graph audit

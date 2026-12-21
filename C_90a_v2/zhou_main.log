@@ -1,0 +1,17 @@
+Uniform comparison at K = 13000
+Primes, factorial and tail checks passed
+1-Q upper 0.1632946636477786
+Scalar upper bounds 1.6856841443116314 0.0011776351668445 0.0000424602554151
+Total before corrections 1.8501989033816694
+initial smooth terms 2309712
+DP states 152171535
+saving scaled 979253092299569627 of 1152921504606846976
+Uniform bound before the mod-4 correction 1.0008322393141962
+2-adic marginal floor and first layer 568953759401 334762388028 over 1000000000000
+Q and Q_odd lower 0.8367053363522214 0.9546112711480238
+Checked 269218 incompatible sets and 182347 pair / 163876 pressure capacities
+Credits by (pairs, pressure arcs) in units of 10^-17 [((1, 2), 61107656649400), ((1, 4), 19082728607682), ((3, 0), 289013), ((3, 3), 4928476748673), ((3, 4), 4855832404865)]
+Mod-4 correction lower 0.0008997469469963
+Final upper 0.9999324923671998
+Margin lower 0.0000675076328002
+PASS: under the analytic reduction, C90 <= 12999
