@@ -1,0 +1,17 @@
+Uniform cutoff 12900
+Prime bounds and scalar tail checked
+Odd roots 2098581 upper slope 5.1832485636700000
+Q lower 0.8361720681141710 Q_odd lower 0.9545341194348862
+Finite interval 0.8373974199251664 0.8374017154988023
+Odd interval 0.1227935862800000 0.1227954138974691
+Tail upper 0.0012200878057502 odd baseline upper 0.1198741470228391
+Available coefficient lower 0.8551802440594620
+Future weight lower 0.7175249368031796
+Gap upper 0.0024497351903813
+constant 0.0078446708596791 diagonal 0.0051651903468361 mass charge 0.0000000000000000
+imbalance ceiling 0.0215336093818300 rank term 0.0000289810208131
+credit lower, pending PSD 0.0026504994920300
+positive integer lower pivots 4096, smallest 92689580, border removed at 1211, entries 545784333
+Conditional credit at least 0.0026504994920300
+Upper endpoint 0.9997992356983513
+PASS, conditional on the analytic proof, C90 <= 12899

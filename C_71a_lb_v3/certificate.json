@@ -1,0 +1,76 @@
+{
+  "constant": "C_71a",
+  "description": "Fourier Entropy-Influence lower bound C_71 >= C_mon > 65218511676897 / 10^13 via a 12-stage dependent positive-bias AG(2,3) round architecture with 4-level biased corner gates on arm levels 0 and 2 and 1-level-unrolled exact base PlainBound",
+  "C": "65218511676897/10000000000000",
+  "C_decimal": "6.5218511676897",
+  "live_baselines": {
+    "Vat2026_unasterisked": {
+      "bound": "6.521851167347822397",
+      "source": "doi:10.5281/zenodo.24602034 / jagritvats/fei-c71-record@05323fdfcb458d4d0976400ede79044ab8b019a9 (replayed WM2026 doi:10.5281/zenodo.24777753)"
+    },
+    "Gu2026_asterisked": {
+      "bound": "6.52185116767",
+      "source": "FireflySentinel/optimization-constants-llm-experiment@6e9d42ee5eaaa806103f00ae67a7f1a975158f19"
+    },
+    "Kaw2026_71a_asterisked": {
+      "bound": "6.521851167681",
+      "source": "doi:10.5281/zenodo.25248544"
+    },
+    "Tir2026_71a_v2_asterisked": {
+      "bound": "6.5218511676824",
+      "source": "theslyprofessor/opt-certs-2026-12@059163751e408b5b9ebebb0ce750ddda023480d0"
+    },
+    "Du2026_71a_palomar_lean4": {
+      "bound": "6.521851167688",
+      "source": "PALOMAR-2026-12-19-000244 v1 / math-optimization-problems/c71a-fourier-entropy-influence@ba71bff9cc0a59ecc9eb13b4b9ac24f66245b91a"
+    }
+  },
+  "precision": {
+    "bits": 160,
+    "log_series_terms": 58
+  },
+  "base_fixed_point": {
+    "depth_A": 16,
+    "depth_F": 17,
+    "plain_base_penalty": "1/30",
+    "plain_unrolled_penalty": "7/500",
+    "plain_domain_bound": "9/10000"
+  },
+  "invariant_interval": {
+    "bottom": "446/1000000",
+    "middle": "4462/10000000",
+    "top": "448/1000000"
+  },
+  "lyapunov": {
+    "A_curv": "53/10",
+    "delta": "23745/10000000"
+  },
+  "stage_schedule": {
+    "stages": [
+      {"name": "T0", "steps": 8, "e0": null, "e1": null, "e2": null, "cg0_mode": "init_G_0", "cg2_mode": null},
+      {"name": "T1", "steps": 8, "e0": 8, "e1": null, "e2": 3, "cg0_mode": "half_half_1lvl_prev8", "cg2_mode": null},
+      {"name": "T2", "steps": 7, "e0": 8, "e1": null, "e2": 4, "cg0_mode": "cg0_5q_prev8", "cg2_mode": null},
+      {"name": "T3", "steps": 7, "e0": 7, "e1": 4, "e2": 3, "cg0_mode": "cg0_5q_exp7", "cg2_mode": null},
+      {"name": "T4", "steps": 7, "e0": 7, "e1": 4, "e2": 4, "cg0_mode": "cg0_5q_exp7", "cg2_mode": null},
+      {"name": "T5", "steps": 7, "e0": 7, "e1": 3, "e2": 3, "cg0_mode": "cg0_5q_exp7", "cg2_mode": null},
+      {"name": "T6", "steps": 7, "e0": 7, "e1": 3, "e2": 3, "cg0_mode": "cg0_5q_exp7", "cg2_mode": null},
+      {"name": "T7", "steps": 7, "e0": 7, "e1": 4, "e2": 4, "cg0_mode": "cg0_5q_exp7", "cg2_mode": null},
+      {"name": "T8", "steps": 7, "e0": 7, "e1": 3, "e2": 3, "cg0_mode": "cg0_5q_exp7", "cg2_mode": null},
+      {"name": "T9", "steps": 7, "e0": 7, "e1": 3, "e2": 3, "cg0_mode": "cg0_5q_exp7", "cg2_mode": null},
+      {"name": "T10", "steps": 7, "e0": 7, "e1": 4, "e2": 4, "cg0_mode": "cg0_5q_exp7", "cg2_mode": null},
+      {"name": "T11", "steps": 8, "e0": 7, "e1": 1, "e2": 4, "cg0_mode": "cg0_5q_exp7", "cg2_mode": "cg2_d4"}
+    ],
+    "low_branch": {"stage": 11, "step": 8, "expand9_count": 2},
+    "high_branch": {"stage": 11, "step": 7, "expand9_count": 3}
+  },
+  "seed_gate": {
+    "formula": "z OR (y_1 AND ... AND y_11 AND (u_5 OR u_6 OR u_7 OR Thr_3(u_1, u_2, u_3, u_4)))",
+    "total_vars": 19,
+    "and_chain_len": 11,
+    "h_vars": 7,
+    "expected_h_ones": 117,
+    "expected_h_influence": "45/64",
+    "expected_mean": "117/262144",
+    "expected_influence": "263359/262144"
+  }
+}

@@ -1,0 +1,45 @@
+Uniform cutoff 12900
+Prime bounds and scalar tail checked
+Odd roots 2098581 upper slope 5.1832485636700000
+Q lower 0.8361720681141710 Q_odd lower 0.9545341194348862
+Finite interval 0.8373974199251664 0.8374017154988023
+Odd interval 0.1227935862800000 0.1227954138974691
+Tail upper 0.0012200878057502 odd baseline upper 0.1198741470228391
+Available coefficient lower 0.8551802440594620
+Future weight lower 0.7175249368031796
+Gap upper 0.0024497351903813
+Maximum witness depth 1
+constant 0.0078062044445140 diagonal 0.0050930861571666 mass charge 0.0000000000000000
+imbalance ceiling 0.0215336093818393 rank term 0.0000289810208132
+credit lower, pending PSD 0.0026841372665343
+positive integer lower pivots 7168, smallest 173274918, border removed at 2015, entries 2782551705
+Conditional credit at least 0.0026841372665343
+Upper endpoint 0.9997655979238469
+PASS, conditional on the analytic proof, C90 <= 12899
+depth 2 paths 82721 weight 0.0002133729292923 cycle edges 107922 loss 0.0001066864646462
+Maximum witness depth 2
+constant 0.0078595476767556 diagonal 0.0050002210353216 mass charge 0.0000000000000000
+imbalance ceiling 0.0215336093818393 rank term 0.0000289810208132
+credit lower, pending PSD 0.0028303456206209
+positive integer lower pivots 7168, smallest 173274813, border removed at 2120, entries 2790484445
+Conditional credit at least 0.0028303456206209
+Upper endpoint 0.9996193895697603
+PASS, conditional on the analytic proof, C90 <= 12899
+depth 3 paths 75817 weight 0.0000752272137394 cycle edges 123567 loss 0.0001122655166810
+Maximum witness depth 3
+constant 0.0078410285251912 diagonal 0.0049500929110054 mass charge 0.0000000000000000
+imbalance ceiling 0.0215336093818393 rank term 0.0000289810208132
+credit lower, pending PSD 0.0028619545933727
+positive integer lower pivots 7168, smallest 172252155, border removed at 2120, entries 6940066948
+Conditional credit at least 0.0028619545933727
+Upper endpoint 0.9995877805970086
+PASS, conditional on the analytic proof, C90 <= 12899
+depth 4 paths 21196 weight 0.0000090822809445 cycle edges 46329 loss 0.0000308324375447
+Maximum witness depth 4
+constant 0.0078301534468559 diagonal 0.0049372833309985 mass charge 0.0000000000000000
+imbalance ceiling 0.0215336093818393 rank term 0.0000289810208132
+credit lower, pending PSD 0.0028638890950443
+positive integer lower pivots 7168, smallest 172252020, border removed at 2120, entries 7217503307
+Conditional credit at least 0.0028638890950443
+Upper endpoint 0.9995858460953369
+PASS, conditional on the analytic proof, C90 <= 12899

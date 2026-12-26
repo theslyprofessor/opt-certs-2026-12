@@ -1,0 +1,96 @@
+{
+  "constant": "C_45a",
+  "side": "upper_bound",
+  "method": "Zero-Class Binary Indicator Theorem on event E_1 (prob 4/15) across all 400 units (749 primes) of vec_400.txt and full 22-prime base period T_0/4 = 16380 = 180 * 7 * 13, certified via exact 2-point convex-order spreading (L_mod4) and weighted-mean concave merging over a depth-factorized 11-modulus A_180 trie with closed n_13 (depth 2) and n_7 (depth 4) channels (U_zero)",
+  "parameters": {
+    "W_BITS": 64,
+    "V_BITS": 64,
+    "G_LO": 2048,
+    "B_LO": 7500,
+    "G_X": 2048,
+    "B_X": 8192,
+    "G_Z": 800,
+    "B_Z": 2640,
+    "B_WORK": 1320,
+    "TOP_K_FINE": 520,
+    "DEPTH_CLOSE_13": 2,
+    "DEPTH_CLOSE_7": 4,
+    "MAX_JOINT_7": 32,
+    "MAX_PURE_7": 10,
+    "MAX_JOINT_13": 14,
+    "MAX_PURE_13": 6,
+    "MIN_MASS_N7": "1/5000",
+    "A180_TRIE_ORDER": [
+      3,
+      5,
+      9,
+      15,
+      4,
+      12,
+      45,
+      36,
+      18,
+      6,
+      2
+    ],
+    "DEEP_MOD_CAP": {
+      "4": 28,
+      "12": 15,
+      "45": 28,
+      "36": 12,
+      "18": 8,
+      "6": 12,
+      "2": 10
+    }
+  },
+  "baseline_S2026c": {
+    "num": "141020067608644857",
+    "den": "288230376151711744",
+    "dec15": "0.489261643729105"
+  },
+  "L_mod4_E1_lb": {
+    "num": "156719443009582015656498604401585361609",
+    "den": "1276058875953519237987654777869130792960",
+    "dec15": "0.122815213281186"
+  },
+  "U_zero_E1_ub": {
+    "num": "104388801954181546819067398846721876907",
+    "den": "850705917302346158658436518579420528640",
+    "dec15": "0.122708446986246"
+  },
+  "total_reduction_lb": {
+    "num": "272480156619390855795012263005092497",
+    "den": "2552117751907038475975309555738261585920",
+    "dec15": "0.000106766294939"
+  },
+  "certified_upper_bound": {
+    "num": "1248380846131647720961881359667125585263",
+    "den": "2552117751907038475975309555738261585920",
+    "dec15": "0.489154877434166"
+  },
+  "claimed_rational_target": {
+    "num": "97831",
+    "den": "200000",
+    "dec9": "0.489155000"
+  },
+  "comparison_vs_Tir2026_45a_v5": {
+    "v5_exact_dec15": "0.489238326924206",
+    "v5_claimed_dec9": "0.489238400",
+    "margin_vs_v5_exact_dec15": "0.000083449490039",
+    "margin_vs_v5_claimed_dec15": "0.000083522565833"
+  },
+  "verification": {
+    "verifier_file": "verify_45a.py",
+    "verifier_sha256": "3b172908f1226a8dfccefde787d6ae4fdd5aeb53f9de8c6e2cbabe50f3e2d081",
+    "ast_zero_float_violations": 0,
+    "negative_controls_rejected": "14/14",
+    "replay_wall_seconds": "228.06",
+    "replay_max_rss_bytes": 56262656
+  },
+  "pinned_inputs_sha256": {
+    "atoms_rest400_17.txt.gz": "a44bb1b2ec66a8c31f786aa813877d2ccb382231e86cac88125712b1820ee9d4",
+    "kappa.txt": "9ba9eb355870864d8a320e5a33979a84bd8eeec93cdffbc6a03f71e901f4b7c1",
+    "result.json": "86e15d4823e0f56e5b96d37da50f5f8eeb858c029b76085531c5a1990482a093",
+    "vec_400.txt": "752ff8bbb26caa77143e98f58026f4f03bbd738481d31916ba03522ceb20a346"
+  }
+}

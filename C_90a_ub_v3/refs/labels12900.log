@@ -1,0 +1,19 @@
+Uniform cutoff 12900
+Prime bounds and scalar tail checked
+Odd roots 2098581 upper slope 5.1832485636700000
+Q lower 0.8361720681141710 Q_odd lower 0.9545341194348862
+Finite interval 0.8373974199251664 0.8374017154988023
+Odd interval 0.1227935862800000 0.1227954138974691
+Tail upper 0.0012200878057502 odd baseline upper 0.1198741470228391
+Available coefficient lower 0.8551802440594620
+Future weight lower 0.7175249368031796
+Gap upper 0.0024497351903813
+depth 2 paths 82721 weight 0.0002133729292923 cycle edges 107922 loss 0.0001066864646462
+depth 3 paths 75817 weight 0.0000752272137394 cycle edges 123567 loss 0.0001122655166810
+depth 4 paths 21196 weight 0.0000090822809445 cycle edges 46329 loss 0.0000308324375447
+Label comparisons 10240 nonzero multipliers 4855
+Total diagonal 0.0029079873426168 shortfall charge 0.0000000000000000 monotonicity charge 0.0018403918729146
+positive integer lower pivots 7168, smallest 138524224, border removed at 1756, entries 8100565233
+Conditional credit at least 0.0030527932105116
+Upper endpoint 0.9993969419798697
+PASS, conditional on the analytic proof, C90 <= 12899

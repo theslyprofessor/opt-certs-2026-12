@@ -1,0 +1,127 @@
+{
+  "constant": "C_68a",
+  "bound_decimal": "0.5275571",
+  "bound_rational": "5275571/10000000",
+  "R": "0.999999",
+  "certificate_sha256": "a60807e8ff215fd6f2f1044f15b9f7642d67c3ee4f7711fac0f93b9a47cb297f",
+  "n_radial_atoms": 35,
+  "n_kernel_atoms": 15999,
+  "k_cut": 16080,
+  "kA_tail": 52250000,
+  "kB_tail": 25000000,
+  "minA_low_e12": 1092,
+  "minA_low_k": 220,
+  "minB_low_e12": 787,
+  "minB_low_k": 19,
+  "bernstein_A_blocks": 179,
+  "bernstein_A_degrees": 52233920,
+  "bernstein_B_blocks": 211,
+  "bernstein_B_degrees": 24983920,
+  "spot_checks_260bit": [
+    {
+      "k": 16080,
+      "A_over_tau_e12": 124768,
+      "B_over_tau_e12": 428224
+    },
+    {
+      "k": 12508040,
+      "A_over_tau_e12": 115150706,
+      "B_over_tau_e12": 74103685
+    },
+    {
+      "k": 24999999,
+      "A_over_tau_e12": 1025428865,
+      "B_over_tau_e12": 25203982761928
+    },
+    {
+      "k": 52249999,
+      "A_over_tau_e12": 166584291475,
+      "B_over_tau_e12": 8238935728907416244305644
+    }
+  ],
+  "negative_controls_rejected": 12,
+  "negative_controls": [
+    {
+      "name": "NC01_larger_c_+1e-5",
+      "rejected": true,
+      "expected_stage": "exact low-degree check",
+      "reason": "B_1 <= 0 in exact low-degree check"
+    },
+    {
+      "name": "NC02_tighter_c_+1e-7",
+      "rejected": true,
+      "expected_stage": "exact low-degree check",
+      "reason": "B_1 <= 0 in exact low-degree check"
+    },
+    {
+      "name": "NC03_radial_down_1e-7",
+      "rejected": true,
+      "expected_stage": "exact low-degree check",
+      "reason": "A_0 <= 0 in exact low-degree check"
+    },
+    {
+      "name": "NC04_radial_up_1e-7",
+      "rejected": true,
+      "expected_stage": "exact low-degree check",
+      "reason": "B_0 <= 0 in exact low-degree check"
+    },
+    {
+      "name": "NC05_drop_first_kernel",
+      "rejected": true,
+      "expected_stage": "exact low-degree check",
+      "reason": "A_0 <= 0 in exact low-degree check"
+    },
+    {
+      "name": "NC06_drop_tail_kernels",
+      "rejected": true,
+      "expected_stage": "exact low-degree check",
+      "reason": "A_10 <= 0 in exact low-degree check"
+    },
+    {
+      "name": "NC07_degrade_gammaR_-10pct",
+      "rejected": true,
+      "expected_stage": "Tail B dominant comparison failed",
+      "reason": "Tail B dominant comparison failed at k_B"
+    },
+    {
+      "name": "NC08_undersized_kB_tail",
+      "rejected": true,
+      "expected_stage": "Tail B dominant comparison failed",
+      "reason": "Tail B dominant comparison failed at k_B"
+    },
+    {
+      "name": "NC09_weak_wR_tailA",
+      "rejected": true,
+      "expected_stage": "Tail A inequality failed",
+      "reason": "Tail A inequality failed at kA_tail=52250000"
+    },
+    {
+      "name": "NC10_corrupt_radial_bernA",
+      "rejected": true,
+      "expected_stage": "Bernstein A sweep failed",
+      "reason": "Bernstein A sweep failed at k=16080"
+    },
+    {
+      "name": "NC11_boost_radial_bernB",
+      "rejected": true,
+      "expected_stage": "Bernstein B sweep failed",
+      "reason": "Bernstein B sweep failed at k=16080"
+    },
+    {
+      "name": "NC12_tiny_s_tailB_ratio",
+      "rejected": true,
+      "expected_stage": "Tail B kernel ratio condition failed",
+      "reason": "Tail B kernel ratio condition failed"
+    }
+  ],
+  "ast_audit": {
+    "float_literals": 0,
+    "banned_calls": 0,
+    "banned_imports": 0,
+    "assert_statements": 0,
+    "clean": true
+  },
+  "primary_ms": 9686,
+  "negative_controls_ms": 4281,
+  "total_ms": 15020
+}

@@ -1,0 +1,95 @@
+{
+  "schema": "C89a_K4_RAMSEY_WEIGHTED_XOR_SPLIT_V1",
+  "constant": "C_89a",
+  "description": "245,760-block (192 x 40 x 32) weighted symmetric step-graphon upper bound for the Ramsey multiplicity constant of K_4",
+  "G": 192,
+  "Q": 40,
+  "m": 7680,
+  "K": 32,
+  "total_blocks": 245760,
+  "D": 16777216,
+  "W_sum": 1073741859,
+  "num_pairs": 1248,
+  "num_edges": 52161,
+  "active_triangles": 25615,
+  "active_quads_distinct": 903454,
+  "active_diamonds_distinct": 314372,
+  "active_k4s": 154,
+  "data_file": "certificate_data.bin.gz",
+  "data_sha256": "46b15993b735770c517d0b8a4110e7ac0c8be917e3e01e9a14343f403913688a",
+  "data_layout": {
+    "encoding": "gzipped raw little-endian binary",
+    "sections": [
+      {
+        "name": "C",
+        "dtype": "uint8",
+        "shape": [
+          192,
+          192
+        ],
+        "bytes": 36864
+      },
+      {
+        "name": "pairs",
+        "dtype": "uint16_le",
+        "shape": [
+          1248,
+          2
+        ],
+        "bytes": 4992
+      },
+      {
+        "name": "F",
+        "dtype": "uint32_le",
+        "shape": [
+          1248,
+          40,
+          40
+        ],
+        "bytes": 7987200
+      },
+      {
+        "name": "weights",
+        "dtype": "uint32_le",
+        "shape": [
+          7680
+        ],
+        "bytes": 30720
+      },
+      {
+        "name": "edges",
+        "dtype": "int32_le",
+        "shape": [
+          52161,
+          2
+        ],
+        "bytes": 417288
+      },
+      {
+        "name": "split_d",
+        "dtype": "int32_le",
+        "shape": [
+          52161,
+          32
+        ],
+        "bytes": 6676608
+      }
+    ]
+  },
+  "claimed_base_num": "893398671844988164092202645023777164282698898842333968745138252754521687395264",
+  "claimed_t3": "-86438565996466142156430733477559932382253798094069700708678306599459255296",
+  "claimed_t4": "225091555323981655136734143836589690498207174035699354574867959077391754240",
+  "claimed_t5": "-143453748271880760072613038023621960752399401838902386828923831199869824",
+  "claimed_t6": "-4432731011358756196681495961044687751030378700422549994692349142080",
+  "claimed_c4_num": "304946745827798532160194674165651342885722812058756511980926995611120471361752457",
+  "claimed_c4_den": "10118068466254878449345878900777615406976718819719901628403388600645340566344695808",
+  "claimed_dec_ub_num": "301388300390373",
+  "claimed_dec_ub_den": "10000000000000000",
+  "claimed_dec_ub_str": "0.0301388300390373",
+  "exact_decimal_24": "0.030138830039037294046982",
+  "base_decimal_20": "0.03013883012093277610",
+  "split_decimal_20": "-0.00000000008189548205",
+  "margin_vs_ws2026_20": "-0.00000000000936596016",
+  "margin_vs_tir2026_v2_20": "-0.00000000002465589939",
+  "margin_vs_du2026_20": "-0.00000000008388220772"
+}

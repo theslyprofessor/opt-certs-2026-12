@@ -1,0 +1,27 @@
+{
+  "constant": "C_13b",
+  "problem": "Lebesgue universal covering constant (convex upper bound)",
+  "version": "C_13b_v3_kkt_exact",
+  "claimed_upper_bound": [844081119070893, 1000000000000000],
+  "claimed_upper_bound_decimal": "0.844081119070893",
+  "baseline_record_beaten": {
+    "tag": "Tir2026-13b-v2",
+    "claimed_upper_bound": [844081119339, 1000000000000],
+    "exact_area_enclosure_lo": "0.84408111933822118207",
+    "unstarred_lean_record_tag": "Du2026-13b-v2",
+    "unstarred_lean_bound": [16881627, 20000000]
+  },
+  "parameters": {
+    "a": [125314243603025, 1000000000000000],
+    "b0": [36833544750384, 1000000000000000],
+    "c0": [125694965253976, 1000000000000000],
+    "tan_half_delta": [49448704685906, 1000000000000000]
+  },
+  "arithmetic": {
+    "scale_exponent_base_10": 60,
+    "taylor_order": 24,
+    "arcsin_series_terms": 15,
+    "rounding": "outward integer interval arithmetic (zero floats, zero math import)"
+  },
+  "notes": "Exact KKT-optimal 15-digit rational parameters for the (-w, H0) hexagon-face dual Chord Lemma universal cover extending Gu (2026) and Tir2026-13b-v2."
+}
